@@ -6,7 +6,7 @@ These are the recommended steps to create packages and to commit original code.
 
 - create a new git, with README.md
 - in Settings, remove Wiki
-- clone to desktop
+- clone to desktop; name the folder XXX.git
 - add to SourceTree
 - in SourceTree, create a new branch `originals` and switch to it
 - create an `.ignore` with the following content:
