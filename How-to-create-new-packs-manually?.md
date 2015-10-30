@@ -29,7 +29,7 @@ Thumbs.db
 - verify (update on subsequent runs) the VERSION definition in the script;
 - in the package folder, execute script `bash scripts/prepare.sh`;
 - check the `README.md` (created by the script); if not ok, update the script and rerun;
-- commit to the `originals` branch, use full archive name as commit message.
+- either with SourceTree or GitHubDesktop, commit to the `originals` branch; use full archive name as commit message.
 
 Iterate through all existing versions, in chronological order.
 
