@@ -1,0 +1,65 @@
+# How to create new packs manually?
+
+These are the recommended steps to create packages and to commit original code.
+
+## Create package
+
+- create a new git, with README.md
+- in Settings, remove Wiki
+- clone to desktop
+- add to SourceTree
+- in SourceTree, create a new branch `originals` and switch to it
+- create an `.ignore` with the following content:
+
+  ```
+.DS_Store
+Thumbs.db
+```
+- create a new folder `scripts`
+- create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
+
+## Commit original files
+
+- in the package folder execute script `bash scripts/prepare.sh`
+- create `README.md` with explanations about the originals
+- commit, use original archive name as message
+
+Iterate and add all versions to originals; edit `README.md` with each version
+
+## Update package
+
+- switch to master
+- select initial commit
+- in Eclipse, create new C/C++ 'Makefile Project with Existing Code' (name-xpack, Cross ARM GCC)
+- add `./settings/` to `.gitignore`
+- commit using _make Eclipse project_ as message
+
+- merge from original version
+- update files, if/where necessary
+- commit
+- update main `README.md` with changes & other details
+- add `README_XXX.md` to include & src
+- for CMSIS packs, add `generate-vectors.sh` and run it
+- commit
+
+Iterate for al versions
+
+
+## Notes
+
+* Be sure CRLFs are removed during commit. For this set `core.autocrlf` to `input` (on OS X and Linux; use `true` on Windows:
+
+  ```
+git config --global core.autocrlf input
+# Configure Git on OS X or Linux to properly handle line endings
+
+git config --global core.autocrlf true
+# Configure Git on Windows to properly handle line endings
+```
+
+
+## Vendor archives
+
+These are locations where to find archives with original code.
+
+* [µOS++ - Vendor Archives](https://sourceforge.net/projects/micro-os-plus/files/Vendor%20Archives/)
