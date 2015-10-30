@@ -26,13 +26,13 @@ Thumbs.db
 
 ## Commit original files
 
-- in the package folder execute script `bash scripts/prepare.sh`
-- create `README.md` with explanations about the originals
-- commit, use original archive name as message
+- in the package folder, execute script `bash scripts/prepare.sh`
+- check the `README.md` (created by the script)
+- commit to the `originals` branch, use full archive name as commit message
 
-Iterate and add all versions to originals; edit `README.md` with each version
+Iterate through all existing versions, in chronological order.
 
-## Update package
+## Customise package
 
 - switch to master
 - select initial commit
