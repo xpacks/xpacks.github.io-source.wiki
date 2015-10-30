@@ -10,10 +10,7 @@ These are the recommended steps to create packages and to commit original code.
 - add to SourceTree 
   * in the Repository Browser, create New Group **xPacks**
   * select the new group
-  * New Repository -> Add existing local repository; select XXX.git)
-- in SourceTree, 
-  * select master, initial commit
-  * create a new branch named `originals` and switch to it
+  * New Repository → Add existing local repository; select XXX.git)
 - open the XXX.git folder in Atom, to edit files
 - create an `.ignore` with the following content:
 
@@ -21,6 +18,9 @@ These are the recommended steps to create packages and to commit original code.
 .DS_Store
 Thumbs.db
 ```
+- in SourceTree, 
+  * select master, initial commit
+  * create a new branch named `originals` and switch to it
 - create a new folder `scripts`
 - create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
 
@@ -37,11 +37,11 @@ Iterate through all existing versions, in chronological order.
 
 - switch to master
 - select initial commit
-- in Eclipse, create new C/C++ 'Makefile Project with Existing Code' (name-xpack, Cross ARM GCC)
+- in Eclipse, **File** → **New** → **Makefile Project with Existing Code** (XXX-xpack, Cross ARM GCC)
 - add `./settings/` to `.gitignore`
 - commit using _make Eclipse project_ as message
 
-- merge from original version
+- on master, merge the first commit from the `originals` branch
 - update files, if/where necessary
 - commit
 - update main `README.md` with changes & other details
