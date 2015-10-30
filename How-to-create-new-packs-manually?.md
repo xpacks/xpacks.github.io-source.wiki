@@ -7,8 +7,14 @@ These are the recommended steps to create packages and to commit original code.
 - create a new git, with README.md
 - in Settings, remove Wiki
 - clone to desktop; name the folder XXX.git
-- add to SourceTree
-- in SourceTree, create a new branch `originals` and switch to it
+- add to SourceTree 
+  * in the Repository Browser, create New Group **xPacks**
+  * select the new group
+  * New Repository -> Add existing local repository; select XXX.git)
+- in SourceTree, 
+  * select master, initial commit
+  * create a new branch named `originals` and switch to it
+- open the XXX.git folder in Atom, to edit files
 - create an `.ignore` with the following content:
 
   ```
