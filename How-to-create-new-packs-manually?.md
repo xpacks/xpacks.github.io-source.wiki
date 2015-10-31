@@ -44,9 +44,11 @@ Iterate through all existing versions, in chronological order.
 - on master, merge the first commit from the `originals` branch
 - update files, if/where necessary
 - commit
-- update main `README.md` with changes & other details
-- add `README_XXX.md` to include & src
+- add `tests`
+- commit
 - for CMSIS packs, add `generate-vectors.sh` and run it
+- commit
+- update main `README.md` with changes & other details
 - commit
 
 Iterate for al versions
