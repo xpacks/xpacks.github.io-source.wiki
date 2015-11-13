@@ -49,16 +49,23 @@ Iterate through all existing versions, in chronological order.
 
 ## Customise package
 
-- switch to master
+- switch to `xpack`
 - select initial commit
-- in Eclipse, **File** → **New** → **Makefile Project with Existing Code** (XXX-xpack, Cross ARM GCC)
-- commit using _make Eclipse project_ as message
+- in Eclipse, **File** → **New** → **Project** 
+  - Project name: XXX-xpack
+  - Disable Use default location
+  - select .git folder
+  - Next
+  - Finish
+- commit to `xpack` using _make Eclipse project_ as message
 
-- on master, merge the first commit from the `originals` branch
+
+- in SourceTree, on `xpack`, merge the first commit from the `originals` branch
 - update files, if/where necessary
 - commit
-- add `tests`
-- commit
+- add `tests` & run-tests.sh
+- update README
+- commit on `xpack`
 - for CMSIS packs, add `generate-vectors.sh` and run it
 - commit
 - update main `README.md` with changes & other details
