@@ -38,6 +38,7 @@ settings/
 
 - verify (update on subsequent runs) the VERSION definition in the script;
 - in the package folder, execute script 
+
   ```
 bash scripts/prepare.sh
 ```
