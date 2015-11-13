@@ -17,6 +17,7 @@ These are the recommended steps to create packages and to commit original code.
   ```
 .DS_Store
 Thumbs.db
+settings/
 ```
 - in SourceTree, 
   * select master, initial commit
@@ -38,7 +39,6 @@ Iterate through all existing versions, in chronological order.
 - switch to master
 - select initial commit
 - in Eclipse, **File** → **New** → **Makefile Project with Existing Code** (XXX-xpack, Cross ARM GCC)
-- add `./settings/` to `.gitignore`
 - commit using _make Eclipse project_ as message
 
 - on master, merge the first commit from the `originals` branch
