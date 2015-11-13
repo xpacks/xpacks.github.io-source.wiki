@@ -1,17 +1,19 @@
 # How to create new packs manually?
 
-These are the recommended steps to create packages and to commit original code.
+These are the recommended steps to create packages and to recreate the repository for original code distributed as archives.
 
 ## Create package
 
 - create a new git, with README.md
-- in Settings, remove Wiki
+- in Settings, remove Wikis
 - clone to desktop; name the folder XXX.git
-- add to SourceTree 
-  * in the Repository Browser, create New Group **xPacks**
-  * select the new group
-  * New Repository → Add existing local repository; select XXX.git)
 - open the XXX.git folder in Atom, to edit files
+- edit README.md
+
+  ```
+This project does not use the `master` branch, please
+switch to the `xpack` branch to get the project files.
+```
 - create an `.ignore` with the following content:
 
   ```
@@ -19,18 +21,28 @@ These are the recommended steps to create packages and to commit original code.
 Thumbs.db
 settings/
 ```
-- in SourceTree, 
-  * select master, initial commit
-  * create a new branch named `originals` and switch to it
+- in GitHub Desktop, commit, with message "update master README"
+- in GitHub Desktop, add branch `xpack`
+- in GitHub Desktop, return to `master`
+- in GitHub Desktop, add branch `originals`
+
+- add to SourceTree 
+  * in the Repository Browser, create New Group **xPacks**
+  * select the new group
+  * New Repository → Add existing local repository; select XXX.git)
+
 - create a new folder `scripts`
 - create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
 
 ## Commit original files
 
 - verify (update on subsequent runs) the VERSION definition in the script;
-- in the package folder, execute script `bash scripts/prepare.sh`;
+- in the package folder, execute script 
+  ```
+bash scripts/prepare.sh
+```
 - check the `README.md` (created by the script); if not ok, update the script and rerun;
-- either with SourceTree or GitHubDesktop, commit to the `originals` branch; use full archive name as commit message.
+- in GitHub Desktop, commit to the `originals` branch; use full archive name as commit message.
 
 Iterate through all existing versions, in chronological order.
 
