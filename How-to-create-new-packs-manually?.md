@@ -73,6 +73,11 @@ Iterate through all existing versions, in chronological order.
 
 Iterate for al versions
 
+## Add tags
+
+Use semver, preferably with original CMSIC pack values.
+
+Enter tags in chronological order, oldest first, otherwise GitHub will show them in bad order.
 
 ## Notes
 
