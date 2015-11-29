@@ -14,7 +14,7 @@ These are the recommended steps to create packages and to recreate the repositor
 This project does not use the `master` branch, please
 switch to the `xpack` branch to get the project files.
 ```
-- create an `.ignore` with the following content:
+- create an `.gitignore` with the following content:
 
   ```
 .DS_Store
