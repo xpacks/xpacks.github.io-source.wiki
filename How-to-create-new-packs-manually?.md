@@ -48,6 +48,10 @@ bash scripts/prepare.sh
 
 Iterate through all existing versions, in chronological order.
 
+## Push committed branches
+
+For both `master` and `originals`, push commits to GitHub (Sync in GitHub Desktop).
+
 ## Customise package
 
 - switch to `xpack`
@@ -74,9 +78,19 @@ Iterate through all existing versions, in chronological order.
 
 Iterate for al versions
 
+## Push committed branches
+
+For `xpack`, push commits to GitHub (Sync in GitHub Desktop).
+
+In GitHub Settings, set `xpack` as **Default branch**.
+
 ## Add tags
 
-Use semver, preferably with original CMSIC pack values.
+Use [semver](http://semver.org), preferably with the original CMSIC pack release version names, prefixed with `v`, as suggested by GitHub:
+
+```
+v2.6.0
+```
 
 Enter tags in chronological order, oldest first, otherwise GitHub will show them in bad order.
 
