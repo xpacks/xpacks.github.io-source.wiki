@@ -32,7 +32,7 @@ Thumbs.db
   * select the new group
   * New Repository → Add existing local repository; select XXX.git)
 
-- create a new folder `scripts`
+- in `originals`, create a new folder `scripts`
 - create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
 
 ## Commit original files
