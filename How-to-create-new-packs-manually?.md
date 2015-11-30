@@ -18,7 +18,7 @@ SourceTree is required:
 
 * to manage submodules
 * to do selective merges 
-* ocasionaly for features like _Append to last commit_
+* ocasionaly for features like _Amend last commit_
 
 On first run:
 
@@ -105,9 +105,10 @@ yotta_modules/
 * resolve conflicts, if necessary
 * commit to `xpack`
 * add `xpack.json` (copy from another project and edit)
+* add LICENSE.txt (or .pdf), if needed
 * add `.xcdl.json` (copy from another project and edit)
 * update main `README.md` with changes & other details
-* with GitHub Desktop, commit to `xpack`
+* with GitHub Desktop, commit to `xpack`, using _add xpack.json and .xcdl.json_ as message
 
 For CMSIS packs:
 
@@ -115,8 +116,8 @@ For CMSIS packs:
 * with Terminal, run `bash scripts/generate-vectors.sh`
 * add `generate-xpdsc.sh` (copy from another project and edit)
 * with Terminal, run `bash scripts/generate-xpdsc.sh`
-* with Atom, update main `README.md` with changes & other details
-* with GitHub Desktop, commit to `xpack`
+* with Eclipse, update main `README.md` with details about vectors
+* with GitHub Desktop, commit to `xpack` using _add vectors and xpdsc.json_ as message
 
 Add tests:
 
