@@ -2,6 +2,11 @@
 
 These are the recommended steps to create packages and to recreate the repository for original code distributed as archives.
 
+## Prerequisites
+
+* with a browser, at GitHub, clone `xpacks/repo` to desktop
+* open the project with Eclipse; later on all edits from Eclipse will be done via this project
+
 ## Create the package
 
 * with a browser, at GitHub, create a new git project, with `README.md`
@@ -12,7 +17,7 @@ These are the recommended steps to create packages and to recreate the repositor
 SourceTree is required:
 
 * to manage submodules
-* to do selective merges and 
+* to do selective merges 
 * ocasionaly for features like _Append to last commit_
 
 On first run:
@@ -32,14 +37,14 @@ For each new repository:
 
 ## Populate initial files
 
-* with Atom, open the `XXX-xpack` folder, to edit files
-* with Atom, edit `README.md`
+* with Eclipse, open the `XXX-xpack` folder, to edit files
+* with Eclipse, edit `README.md`
 
 ```
 This project does not use the `master` branch, please
 switch to the `xpack` branch to get the project files.
 ```
-* with Atom, create an `.gitignore` with the following content:
+* with Eclipse, create an `.gitignore` with the following content:
  
 ```
 .DS_Store
@@ -51,8 +56,8 @@ Thumbs.db
 * with GitHub Desktop, add branch `xpack`
 * with GitHub Desktop, return to `master`
 * with GitHub Desktop, add branch `originals`
-* with Atom, in `originals`, create a new folder `scripts`
-* with Atom, create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
+* with Eclipse, in `originals`, create a new folder `scripts`
+* with Eclipse, create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
 
 ## Prepare the original files
 
@@ -62,7 +67,7 @@ Thumbs.db
 ```
 bash scripts/prepare.sh
 ```
-* with Atom, check the `README.md` (created by the script); if not ok, update the script and rerun;
+* with Eclipse, check the `README.md` (created by the script); if not ok, update the script and rerun;
 
 ## Commit the original files
 
@@ -78,7 +83,7 @@ Iterate through all existing versions, in chronological order.
 ## Customise package
 
 * with GitHub Desktop, switch to `xpack`
-* with Atom, edit the `.gitignore` to add
+* with Eclipse, edit the `.gitignore` to add
 
 ```
 .yotta.json
@@ -88,25 +93,36 @@ yotta_targets/
 yotta_modules/
 ```
 * with GitHub Desktop, select initial commit
-* in Eclipse, **File** → **New** → **Project** 
+* with Eclipse, **File** → **New** → **Project** 
   * Project name: XXX-xpack
   * Disable Use default location
   * select `XXX-xpack` folder
   * Next
   * Finish
 * with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
+* with Eclipse, remove the newly created project, further edits will go via the `xpacks-repo` project
 * with SourceTree, on `xpack`, merge the first commit from the `originals` branch
-* update files, if/where necessary
-* commit
+* resolve conflicts, if necessary
+* commit to `xpack`
+* add `xpack.json` (copy from another project and edit)
+* add `.xcdl.json` (copy from another project and edit)
+* update main `README.md` with changes & other details
+* with GitHub Desktop, commit to `xpack`
+
+For CMSIS packs:
+
+* add `generate-vectors.sh` (copy from another project and edit)
+* with Terminal, run `bash scripts/generate-vectors.sh`
+* add `generate-xpdsc.sh` (copy from another project and edit)
+* with Terminal, run `bash scripts/generate-xpdsc.sh`
+* with Atom, update main `README.md` with changes & other details
+* with GitHub Desktop, commit to `xpack`
+
+Add tests:
+
 * add folder `test`
 * create tests, describe them in `test/README.md`
 * add file `scripts/run-tests.sh`
-* update `README.md`
-* commit on `xpack`
-* for CMSIS packs, add `generate-vectors.sh` and run it
-* commit
-* update main `README.md` with changes & other details
-* commit
 
 Iterate for all versions.
 
