@@ -45,11 +45,6 @@ switch to the `xpack` branch to get the project files.
 .DS_Store
 Thumbs.db
 .settings/
-.yotta.json
-upload.tar.gz
-build/
-yotta_targets/
-yotta_modules/
 ```
 * with GitHub Desktop, commit, with message _update master README_
 * with GitHub Desktop, Sync (to push the `master` branch)
@@ -83,6 +78,15 @@ Iterate through all existing versions, in chronological order.
 ## Customise package
 
 * with GitHub Desktop, switch to `xpack`
+* with Atom, edit the `.gitignore` to add
+
+```
+.yotta.json
+upload.tar.gz
+build/
+yotta_targets/
+yotta_modules/
+```
 * with GitHub Desktop, select initial commit
 * in Eclipse, **File** → **New** → **Project** 
   * Project name: XXX-xpack
