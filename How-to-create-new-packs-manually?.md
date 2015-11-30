@@ -9,7 +9,7 @@ These are the recommended steps to create packages and to recreate the repositor
 
 ## Add to SourceTree 
 
-SourceTree is required 
+SourceTree is required:
 
 * to manage submodules
 * to do selective merges and 
