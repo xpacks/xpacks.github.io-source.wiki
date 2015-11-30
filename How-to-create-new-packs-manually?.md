@@ -11,7 +11,7 @@ These are the recommended steps to create packages and to recreate the repositor
 ## Add to SourceTree 
 
 * (on first run: in the Repository Browser, create New Group **xPacks**)
-* select the new group
+* select the xPacks group
 * New Repository → Add existing local repository; select `XXX.git`
 
 ## Populate initial files
