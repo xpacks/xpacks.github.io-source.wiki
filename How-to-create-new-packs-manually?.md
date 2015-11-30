@@ -57,7 +57,8 @@ Iterate through all existing versions, in chronological order.
 
 ## Push committed branches
 
-For both `master` and `originals`, push commits to GitHub (Sync in GitHub Desktop).
+* with GitHub Desktop, select `master` and Sync, to push commits
+* with GitHub Desktop, select `originals` and Sync, to push commits
 
 ## Customise package
 
@@ -87,13 +88,12 @@ Iterate for al versions
 
 ## Push committed branches
 
-For `xpack`, push commits to GitHub (Sync in GitHub Desktop).
-
-In GitHub Settings, set `xpack` as **Default branch**.
+* with GitHub Desktop, select `xpack` and Sync, to push commits
+* with GitHub → Settings, configure `xpack` as **Default branch**.
 
 ## Add tags
 
-Use [semver](http://semver.org), preferably with the original CMSIC pack release version names, prefixed with `v`, as suggested by GitHub:
+Using the [Semantic Versioning](http://semver.org) syntax, preferably with the original CMSIC pack release version names, prefixed with `v`, as suggested by GitHub:
 
 ```
 v2.6.0
