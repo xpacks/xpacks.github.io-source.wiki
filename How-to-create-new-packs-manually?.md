@@ -75,8 +75,10 @@ Iterate through all existing versions, in chronological order.
 * with SourceTree, on `xpack`, merge the first commit from the `originals` branch
 * update files, if/where necessary
 * commit
-* add `tests` & run-tests.sh
-* update README
+* add folder `test`
+* create tests, describe them in `test/README.md`
+* add file `scripts/run-tests.sh`
+* update `README.md`
 * commit on `xpack`
 * for CMSIS packs, add `generate-vectors.sh` and run it
 * commit
