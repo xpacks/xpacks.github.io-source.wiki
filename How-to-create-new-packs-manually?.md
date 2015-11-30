@@ -113,9 +113,15 @@ yotta_modules/
 For CMSIS packs:
 
 * add `generate-vectors.sh` (copy from another project and edit)
-* with Terminal, run `bash scripts/generate-vectors.sh`
+* with Terminal, run 
+```
+bash scripts/generate-vectors.sh
+```
 * add `generate-xpdsc.sh` (copy from another project and edit)
-* with Terminal, run `bash scripts/generate-xpdsc.sh`
+* with Terminal, run 
+```
+bash scripts/generate-xpdsc.sh
+```
 * with Eclipse, update main `README.md` with details about vectors
 * with GitHub Desktop, commit to `xpack` using _add vectors and xpdsc.json_ as message
 
