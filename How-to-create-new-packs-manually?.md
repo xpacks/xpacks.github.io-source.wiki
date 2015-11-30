@@ -6,19 +6,29 @@ These are the recommended steps to create packages and to recreate the repositor
 
 * with a browser, at GitHub, create a new git project, with `README.md`
 * in GitHub Settings, remove Wikis
-* clone to desktop; name the folder `XXX.git`
 
 ## Add to SourceTree 
 
-SourceTree is required to do selective merges and for features like Append to last commit:
+SourceTree is required to do selective merges and for features like _Append to last commit_:
 
-* (on first run: in the Repository Browser, create New Group **xPacks**)
+On first run:
+
+* in the Repository Browser, create New Group **xPacks**)
 * select the xPacks group
-* New Repository → Add existing local repository; select `XXX.git`
+* New Repository → Clone from URL: https://github.com/xpacks/xpacks-repo.git
+
+For each new repository:
+
+* with Finder, create new folder `XXX-xpack`
+* with SourceTree, Repository → Add Submodule, from GitHub RUL to new folder
+
+## Add to GitHub Desktop 
+
+* with GitHub Desktop, Add → select folder `XXX-xpack`
 
 ## Populate initial files
 
-* with Atom, open the `XXX.git` folder, to edit files
+* with Atom, open the `XXX-xpack` folder, to edit files
 * with Atom, edit `README.md`
 
 ```
