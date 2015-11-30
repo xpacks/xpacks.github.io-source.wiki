@@ -116,6 +116,7 @@ git config --global core.autocrlf true
 
 ## Vendor archives
 
-These are locations where to find archives with original code.
+These are locations where to find archives with original code:
 
+* at Keil, URLs like http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.6.0.pack
 * [µOS++ - Vendor Archives](https://sourceforge.net/projects/micro-os-plus/files/Vendor%20Archives/)
