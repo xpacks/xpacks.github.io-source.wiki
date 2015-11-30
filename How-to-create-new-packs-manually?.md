@@ -10,7 +10,7 @@ These are the recommended steps to create packages and to recreate the repositor
 
 ## Add to SourceTree 
 
-Although not mandatory, it is useful to also have SourceTree available, for just in case (like Append to last commit):
+SourceTree is required to do selective merges and for features like Append to last commit:
 
 * (on first run: in the Repository Browser, create New Group **xPacks**)
 * select the xPacks group
@@ -72,7 +72,7 @@ Iterate through all existing versions, in chronological order.
   * Next
   * Finish
 * with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
-* with GitHub Desktop, on `xpack`, merge the first commit from the `originals` branch
+* with SourceTree, on `xpack`, merge the first commit from the `originals` branch
 * update files, if/where necessary
 * commit
 * add `tests` & run-tests.sh
