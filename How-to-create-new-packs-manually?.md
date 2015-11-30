@@ -9,7 +9,11 @@ These are the recommended steps to create packages and to recreate the repositor
 
 ## Add to SourceTree 
 
-SourceTree is required to do selective merges and for features like _Append to last commit_:
+SourceTree is required 
+
+* to manage submodules
+* to do selective merges and 
+* ocasionaly for features like _Append to last commit_
 
 On first run:
 
