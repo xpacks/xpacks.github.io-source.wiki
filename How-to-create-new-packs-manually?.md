@@ -12,7 +12,7 @@ These are the recommended steps to create packages and to recreate the repositor
 
 * (on first run: in the Repository Browser, create New Group **xPacks**)
 * select the new group
-* New Repository → Add existing local repository; select `XXX.git`)
+* New Repository → Add existing local repository; select `XXX.git`
 
 ## Populate initial files
 
