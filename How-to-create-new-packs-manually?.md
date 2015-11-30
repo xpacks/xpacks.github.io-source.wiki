@@ -17,7 +17,7 @@ SourceTree is required:
 
 On first run:
 
-* in the Repository Browser, create New Group **xPacks**)
+* in the Repository Browser, create New Group **xPacks**
 * select the xPacks group
 * New Repository → Clone from URL: https://github.com/xpacks/xpacks-repo.git
 
