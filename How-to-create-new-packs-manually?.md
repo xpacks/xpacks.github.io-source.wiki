@@ -9,22 +9,23 @@ These are the recommended steps to create packages and to recreate the repositor
 - clone to desktop; name the folder `XXX.git`
 
 ## Add to SourceTree 
-  * in the Repository Browser, create New Group **xPacks**
-  * select the new group
-  * New Repository → Add existing local repository; select `XXX.git`)
+
+* (on first run: in the Repository Browser, create New Group **xPacks**)
+* select the new group
+* New Repository → Add existing local repository; select `XXX.git`)
 
 ## Populate initial files
 
 - with Atom, open the `XXX.git` folder, to edit files
 - with Atom, edit `README.md`
 
-  ```
+```
 This project does not use the `master` branch, please
 switch to the `xpack` branch to get the project files.
 ```
 - with Atom, create an `.gitignore` with the following content:
-
-  ```
+ 
+```
 .DS_Store
 Thumbs.db
 .project
