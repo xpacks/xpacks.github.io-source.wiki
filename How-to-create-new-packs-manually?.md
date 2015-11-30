@@ -4,11 +4,13 @@ These are the recommended steps to create packages and to recreate the repositor
 
 ## Create the package
 
-- with a browser, at GitHub, create a new git project, with `README.md`
-- in GitHub Settings, remove Wikis
-- clone to desktop; name the folder `XXX.git`
+* with a browser, at GitHub, create a new git project, with `README.md`
+* in GitHub Settings, remove Wikis
+* clone to desktop; name the folder `XXX.git`
 
 ## Add to SourceTree 
+
+Although not mandatory, it is useful to also have SourceTree available, for just in case (like Append to last commit):
 
 * (on first run: in the Repository Browser, create New Group **xPacks**)
 * select the xPacks group
@@ -16,14 +18,14 @@ These are the recommended steps to create packages and to recreate the repositor
 
 ## Populate initial files
 
-- with Atom, open the `XXX.git` folder, to edit files
-- with Atom, edit `README.md`
+* with Atom, open the `XXX.git` folder, to edit files
+* with Atom, edit `README.md`
 
 ```
 This project does not use the `master` branch, please
 switch to the `xpack` branch to get the project files.
 ```
-- with Atom, create an `.gitignore` with the following content:
+* with Atom, create an `.gitignore` with the following content:
  
 ```
 .DS_Store
@@ -31,65 +33,65 @@ Thumbs.db
 .project
 .settings/
 ```
-- with GitHub Desktop, commit, with message _update master README_
-- with GitHub Desktop, Sync (to push the `master` branch)
-- with GitHub Desktop, add branch `xpack`
-- with GitHub Desktop, return to `master`
-- with GitHub Desktop, add branch `originals`
-- with Atom, in `originals`, create a new folder `scripts`
-- with Atom, create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
+* with GitHub Desktop, commit, with message _update master README_
+* with GitHub Desktop, Sync (to push the `master` branch)
+* with GitHub Desktop, add branch `xpack`
+* with GitHub Desktop, return to `master`
+* with GitHub Desktop, add branch `originals`
+* with Atom, in `originals`, create a new folder `scripts`
+* with Atom, create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
 
 ## Prepare the original files
 
-- verify (update on subsequent runs) the VERSION definition in the script;
-- with a Terminal, in the package folder, run the script 
+* verify (update on subsequent runs) the VERSION definition in the script;
+* with a Terminal, in the package folder, run the script 
 
-  ```
+```
 bash scripts/prepare.sh
 ```
-- with Atom, check the `README.md` (created by the script); if not ok, update the script and rerun;
+* with Atom, check the `README.md` (created by the script); if not ok, update the script and rerun;
 
 ## Commit the original files
 
-- with GitHub Desktop, commit to the `originals` branch; use full archive name as commit message.
+* with GitHub Desktop, commit to the `originals` branch; use full archive name as commit message.
 
 Iterate through all existing versions, in chronological order.
 
 ## Push committed branches
 
-* with GitHub Desktop, select `master` and Sync, to push commits
-* with GitHub Desktop, select `originals` and Sync, to push commits
+* with GitHub Desktop, select `master` and click Sync, to push commits
+* with GitHub Desktop, select `originals` and click Sync, to push commits
 
 ## Customise package
 
-- switch to `xpack`
-- select initial commit
-- in Eclipse, **File** → **New** → **Project** 
-  - Project name: XXX-xpack
-  - Disable Use default location
-  - select .git folder
-  - Next
-  - Finish
-- commit to `xpack` using _make Eclipse project_ as message
+* with GitHub Desktop, switch to `xpack`
+* with GitHub Desktop, select initial commit
+* in Eclipse, **File** → **New** → **Project** 
+  * Project name: XXX-xpack
+  * Disable Use default location
+  * select `XXX.git` folder
+  * Next
+  * Finish
+* with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
 
 
-- in SourceTree, on `xpack`, merge the first commit from the `originals` branch
-- update files, if/where necessary
-- commit
-- add `tests` & run-tests.sh
-- update README
-- commit on `xpack`
-- for CMSIS packs, add `generate-vectors.sh` and run it
-- commit
-- update main `README.md` with changes & other details
-- commit
+* in SourceTree, on `xpack`, merge the first commit from the `originals` branch
+* update files, if/where necessary
+* commit
+* add `tests` & run-tests.sh
+* update README
+* commit on `xpack`
+* for CMSIS packs, add `generate-vectors.sh` and run it
+* commit
+* update main `README.md` with changes & other details
+* commit
 
-Iterate for al versions
+Iterate for al versions.
 
 ## Push committed branches
 
-* with GitHub Desktop, select `xpack` and Sync, to push commits
-* with GitHub → Settings, configure `xpack` as **Default branch**.
+* with GitHub Desktop, select `xpack` and click Sync, to push commits
+* with a browser, at GitHub project → Settings, configure `xpack` as **Default branch**.
 
 ## Add tags
 
@@ -113,10 +115,9 @@ git config --global core.autocrlf true
 # Configure Git on Windows to properly handle line endings
 ```
 
-
 ## Vendor archives
 
-These are locations where to find archives with original code:
+These are some locations where to find archives with original code:
 
-* at Keil, URLs like http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.6.0.pack
+* at Keil, URLs like http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.6.0.pack, for CMSIS Packs
 * [µOS++ - Vendor Archives](https://sourceforge.net/projects/micro-os-plus/files/Vendor%20Archives/)
