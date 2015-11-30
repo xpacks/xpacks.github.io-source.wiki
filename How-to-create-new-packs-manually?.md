@@ -30,7 +30,6 @@ switch to the `xpack` branch to get the project files.
 ```
 .DS_Store
 Thumbs.db
-.project
 .settings/
 ```
 * with GitHub Desktop, commit, with message _update master README_
