@@ -78,7 +78,7 @@ Iterate through all existing versions, in chronological order.
 * in Eclipse, **File** → **New** → **Project** 
   * Project name: XXX-xpack
   * Disable Use default location
-  * select `XXX.git` folder
+  * select `XXX-xpack` folder
   * Next
   * Finish
 * with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
