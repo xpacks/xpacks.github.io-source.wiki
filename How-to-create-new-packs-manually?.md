@@ -72,9 +72,7 @@ Iterate through all existing versions, in chronological order.
   * Next
   * Finish
 * with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
-
-
-* in SourceTree, on `xpack`, merge the first commit from the `originals` branch
+* with GitHub Desktop, on `xpack`, merge the first commit from the `originals` branch
 * update files, if/where necessary
 * commit
 * add `tests` & run-tests.sh
@@ -85,7 +83,7 @@ Iterate through all existing versions, in chronological order.
 * update main `README.md` with changes & other details
 * commit
 
-Iterate for al versions.
+Iterate for all versions.
 
 ## Push committed branches
 
