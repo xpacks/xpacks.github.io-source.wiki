@@ -2,19 +2,27 @@
 
 These are the recommended steps to create packages and to recreate the repository for original code distributed as archives.
 
-## Create package
+## Create the package
 
-- create a new git, with README.md
-- in Settings, remove Wikis
-- clone to desktop; name the folder XXX.git
-- open the XXX.git folder in Atom, to edit files
-- edit README.md
+- with a browser, at GitHub, create a new git project, with `README.md`
+- in GitHub Settings, remove Wikis
+- clone to desktop; name the folder `XXX.git`
+
+## Add to SourceTree 
+  * in the Repository Browser, create New Group **xPacks**
+  * select the new group
+  * New Repository → Add existing local repository; select `XXX.git`)
+
+## Populate initial files
+
+- with Atom, open the `XXX.git` folder, to edit files
+- with Atom, edit `README.md`
 
   ```
 This project does not use the `master` branch, please
 switch to the `xpack` branch to get the project files.
 ```
-- create an `.gitignore` with the following content:
+- with Atom, create an `.gitignore` with the following content:
 
   ```
 .DS_Store
@@ -22,29 +30,27 @@ Thumbs.db
 .project
 .settings/
 ```
-- in GitHub Desktop, commit, with message "update master README"
-- in GitHub Desktop, add branch `xpack`
-- in GitHub Desktop, return to `master`
-- in GitHub Desktop, add branch `originals`
+- with GitHub Desktop, commit, with message _update master README_
+- with GitHub Desktop, Sync (to push the `master` branch)
+- with GitHub Desktop, add branch `xpack`
+- with GitHub Desktop, return to `master`
+- with GitHub Desktop, add branch `originals`
+- with Atom, in `originals`, create a new folder `scripts`
+- with Atom, create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
 
-- add to SourceTree 
-  * in the Repository Browser, create New Group **xPacks**
-  * select the new group
-  * New Repository → Add existing local repository; select XXX.git)
-
-- in `originals`, create a new folder `scripts`
-- create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
-
-## Commit original files
+## Prepare the original files
 
 - verify (update on subsequent runs) the VERSION definition in the script;
-- in the package folder, execute script 
+- with a Terminal, in the package folder, run the script 
 
   ```
 bash scripts/prepare.sh
 ```
-- check the `README.md` (created by the script); if not ok, update the script and rerun;
-- in GitHub Desktop, commit to the `originals` branch; use full archive name as commit message.
+- with Atom, check the `README.md` (created by the script); if not ok, update the script and rerun;
+
+## Commit the original files
+
+- with GitHub Desktop, commit to the `originals` branch; use full archive name as commit message.
 
 Iterate through all existing versions, in chronological order.
 
