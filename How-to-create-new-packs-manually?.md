@@ -40,7 +40,7 @@ For each new repository:
 
 * with GitHub Desktop, Add → select folder `XXX-xpack`
 
-## Populate initial files
+## Populate initial files (`master` branch)
 
 * with Eclipse, open the `XXX-xpack` folder, to edit files
 * with Eclipse, edit `README.md`
@@ -58,6 +58,9 @@ Thumbs.db
 ```
 * with GitHub Desktop, commit, with message _update master README_
 * with GitHub Desktop, Sync (to push the `master` branch)
+
+## Create `xpack` & `originals` 
+
 * with GitHub Desktop, add branch `xpack`
 * with GitHub Desktop, return to `master`
 * with GitHub Desktop, add branch `originals`
@@ -80,9 +83,8 @@ bash scripts/prepare.sh
 
 Iterate through all existing versions, in chronological order.
 
-## Push committed branches
+## Push `originals` branch
 
-* with GitHub Desktop, select `master` and click Sync, to push commits
 * with GitHub Desktop, select `originals` and click Sync, to push commits
 
 ## Customise package
