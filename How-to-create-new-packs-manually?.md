@@ -4,12 +4,16 @@ These are the recommended steps to create packages and to recreate the repositor
 
 ## Prerequisites
 
-* with a browser, at GitHub, clone `xpacks/repo` to desktop
+* with a browser, at GitHub, clone `xpacks/repo` to GitHub Desktop
 * open the project with Eclipse; later on all edits from Eclipse will be done via this project
 
 ## Create the package
 
-* with a browser, at GitHub, create a new git project, with `README.md`
+* with a browser, at GitHub, 
+  * create a new repository
+  * enter Description
+  * with `README.md`
+  * click Create Repository
 * in GitHub Settings, remove Wikis
 
 ## Add to SourceTree 
