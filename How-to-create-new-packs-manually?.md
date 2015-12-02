@@ -33,8 +33,8 @@ On first run:
 
 For each new repository:
 
-* with Finder, create new folder `XXX-xpack`
-* with SourceTree, Repository → Add Submodule, from GitHub RUL to new folder
+* with Finder, go to `xpacks-repo.git`, navigate down and create a new folder `XXX-xpack`
+* with SourceTree, Repository → Add Submodule, from GitHub URL to new folder
 
 ## Add to GitHub Desktop 
 
