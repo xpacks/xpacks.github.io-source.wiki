@@ -136,6 +136,9 @@ Add tests:
 * add folder `test`
 * create tests, describe them in `test/README.md`
 * add file `scripts/run-tests.sh`
+* run tests (see README.md for details)
+* adjust sources, if needed
+* with GitHub Desktop, commit to `xpack` using _add tests_ as message
 
 Iterate for all versions.
 
