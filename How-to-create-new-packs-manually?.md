@@ -128,6 +128,7 @@ bash scripts/generate-vectors.sh
 ```
 bash scripts/generate-xpdsc.sh
 ```
+* with Eclipse, add `cmsis_device.h` (copy from another project and edit)
 * with GitHub Desktop, commit to `xpack` using _add vectors and xpdsc.json_ as message
 
 Add tests:
