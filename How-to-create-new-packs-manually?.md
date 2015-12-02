@@ -59,9 +59,8 @@ Thumbs.db
 * with GitHub Desktop, commit, with message _update master README_
 * with GitHub Desktop, Sync (to push the `master` branch)
 
-## Create `xpack` & `originals` 
+## Create `originals` branch
 
-* with GitHub Desktop, add branch `xpack`
 * with GitHub Desktop, return to `master`
 * with GitHub Desktop, add branch `originals`
 * with Eclipse, in `originals`, create a new folder `scripts`
@@ -87,9 +86,9 @@ Iterate through all existing versions, in chronological order.
 
 * with GitHub Desktop, select `originals` and click Publish, to push commits
 
-## Customise package
+## Create `xpack` & customise package
 
-* with GitHub Desktop, switch to `xpack`
+* with GitHub Desktop, add branch `xpack` and switch to it
 * with Eclipse, edit the `.gitignore` to add
 
 ```
