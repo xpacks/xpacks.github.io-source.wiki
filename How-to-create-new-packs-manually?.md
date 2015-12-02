@@ -85,7 +85,7 @@ Iterate through all existing versions, in chronological order.
 
 ## Push `originals` branch
 
-* with GitHub Desktop, select `originals` and click Sync, to push commits
+* with GitHub Desktop, select `originals` and click Publish, to push commits
 
 ## Customise package
 
