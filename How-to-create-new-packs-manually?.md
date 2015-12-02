@@ -12,7 +12,8 @@ These are the recommended steps to create packages and to recreate the repositor
 * with a browser, at GitHub, 
   * create a new repository
   * enter Description
-  * with `README.md`
+  * select Public
+  * with Initialize this repository with a README
   * click Create Repository
 * in GitHub Settings, remove Wikis
 
