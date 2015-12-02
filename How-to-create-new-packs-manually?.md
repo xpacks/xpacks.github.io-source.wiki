@@ -142,9 +142,9 @@ Add tests:
 
 Iterate for all versions.
 
-## Push committed branches
+## Publish the branch
 
-* with GitHub Desktop, select `xpack` and click Sync, to push commits
+* with GitHub Desktop, select `xpack` and click Publish, to push the commits
 * with a browser, at GitHub project → Settings, configure `xpack` as **Default branch**.
 
 ## Add tags
