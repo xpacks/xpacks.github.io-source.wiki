@@ -98,7 +98,6 @@ build/
 yotta_targets/
 yotta_modules/
 ```
-* with GitHub Desktop, select initial commit
 * with Eclipse, **File** → **New** → **Project** 
   * Project name: XXX-xpack
   * Disable Use default location
