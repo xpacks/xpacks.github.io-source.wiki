@@ -144,12 +144,13 @@ Add tests:
 * adjust sources, if needed
 * with GitHub Desktop, commit to `xpack` using **add tests** as message
 
-For all other versions:
+For all subsequent versions:
 
 * with SourceTree, on `xpack`, merge the next commit from the `originals` branch
 * resolve conflicts, if necessary
 * commit to `xpack`
 * re-run tests, adjust sources, if needed
+* update main `README.md` with changes & other details
 * commit to `xpack`
 
 ## Publish the branch
