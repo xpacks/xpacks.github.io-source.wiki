@@ -108,7 +108,7 @@ yotta_modules/
 * with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
 * with Eclipse, delete the newly created project (without deleting files), further edits will go via the `xpacks-repo` project
 
-Merge the first commit:
+Merge the oldest original version:
 
 * with SourceTree, on `xpack`, merge the first commit from the `originals` branch
 * resolve conflicts, if necessary
