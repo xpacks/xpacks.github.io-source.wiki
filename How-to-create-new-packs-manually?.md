@@ -56,7 +56,7 @@ switch to the `xpack` branch to get the project files.
 Thumbs.db
 .settings/
 ```
-* with GitHub Desktop, commit, with message _update master README_
+* with GitHub Desktop, commit, with message **update master README**
 * with GitHub Desktop, Sync (to push the `master` branch)
 
 ## Create the `originals` branch
@@ -117,7 +117,7 @@ Merge the oldest original version:
 * add LICENSE.txt (or .pdf), if needed
 * add `.xcdl.json` (copy from another project and edit)
 * update main `README.md` with changes & other details
-* with GitHub Desktop, commit to `xpack`, using _add xpack.json and .xcdl.json_ as message
+* with GitHub Desktop, commit to `xpack`, using **add xpack.json and .xcdl.json** as message
 
 For CMSIS packs:
 
@@ -133,7 +133,7 @@ bash scripts/generate-vectors.sh
 bash scripts/generate-xpdsc.sh
 ```
 * with Eclipse, add `cmsis_device.h` (copy from another project and edit)
-* with GitHub Desktop, commit to `xpack` using _add vectors and xpdsc.json_ as message
+* with GitHub Desktop, commit to `xpack` using **add vectors and xpdsc.json** as message
 
 Add tests:
 
@@ -142,7 +142,7 @@ Add tests:
 * add file `scripts/run-tests.sh`
 * run tests (see README.md for details)
 * adjust sources, if needed
-* with GitHub Desktop, commit to `xpack` using _add tests_ as message
+* with GitHub Desktop, commit to `xpack` using **add tests** as message
 
 For all other versions:
 
