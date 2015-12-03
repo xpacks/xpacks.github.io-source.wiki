@@ -61,7 +61,7 @@ Thumbs.db
 
 ## Create the `originals` branch
 
-* with GitHub Desktop, return to `master`
+* with GitHub Desktop, select the `master` branch
 * with GitHub Desktop, add branch `originals`
 * with Eclipse, in `originals`, create a new folder `scripts`
 * with Eclipse, create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
