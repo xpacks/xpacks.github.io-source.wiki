@@ -88,6 +88,7 @@ Iterate through all existing versions, in chronological order.
 
 ## Create `xpack` & customise package
 
+* with GitHub Desktop, select the `master` branch
 * with GitHub Desktop, add branch `xpack` and switch to it
 * with Eclipse, edit the `.gitignore` to add
 
