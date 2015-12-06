@@ -4,8 +4,7 @@ These are the recommended steps to create packages with original content.
 
 ## Prerequisites
 
-* with a browser, at GitHub, clone `xpacks/repo` to GitHub Desktop
-* open the project with Eclipse; later on all edits from Eclipse will be done via this project
+See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Create the package
 
@@ -92,14 +91,3 @@ v2.6.0
 
 Enter tags in chronological order, oldest first, otherwise GitHub will show them in bad order.
 
-## Notes
-
-* Be sure CRLFs are removed during commit. For this set `core.autocrlf` to `input` (on OS X and Linux; use `true` on Windows:
-
-  ```
-git config --global core.autocrlf input
-# Configure Git on OS X or Linux to properly handle line endings
-
-git config --global core.autocrlf true
-# Configure Git on Windows to properly handle line endings
-```
