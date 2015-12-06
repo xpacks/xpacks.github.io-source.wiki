@@ -88,9 +88,14 @@ yotta_targets/
 ```
 * with GitHub Desktop, commit to `xpack`, using **add xpack.json and .xcdl.json** as message
 
-Add tests:
+## Add content
 
-* add folder `test`
+* with Eclipse, add the `include/XXX` and `src` folders, and populate with files
+* with GitHub Desktop, commit to `xpack` using **add content** as message
+
+## Add tests
+
+* with Eclipse, add folder `test`
 * create tests, describe them in `test/README.md`
 * add file `scripts/run-tests.sh`
 * run tests (see README.md for details)
