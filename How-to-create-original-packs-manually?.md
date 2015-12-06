@@ -59,7 +59,7 @@ yotta_targets/
   * select `XXX-xpack` folder
   * Next
   * Finish
-* with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
+* with GitHub Desktop, commit to `xpack` using **make Eclipse project** as message
 * with Eclipse, delete the newly created project (without deleting files), further edits will go via the `xpacks-repo` project
 * add `xpack.json` (copy from another project and edit)
 * add LICENSE.txt (or .pdf), if needed
