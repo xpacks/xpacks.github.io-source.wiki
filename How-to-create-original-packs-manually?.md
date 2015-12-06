@@ -63,6 +63,21 @@ yotta_targets/
 * with Eclipse, delete the newly created project (without deleting files), further edits will go via the `xpacks-repo` project
 * add `xpack.json` (copy from another project and edit)
 * add LICENSE.txt (or .pdf), if needed
+* add `.xpack_ignore` (copy from another project and edit)
+
+```
+.DS_Store
+.cproject
+.project
+.settings/
+.yotta.json
+NOTICE.md
+Thumbs.db
+build/
+upload.tar.gz
+yotta_modules/
+yotta_targets/
+```
 * add `.xcdl.json` (copy from another project and edit)
 * update main `NOTES.md` with changes & other details
 * with GitHub Desktop, commit to `xpack`, using **add xpack.json and .xcdl.json** as message
