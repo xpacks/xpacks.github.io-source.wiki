@@ -80,6 +80,12 @@ yotta_targets/
 ```
 * add `.xcdl.json` (copy from another project and edit)
 * update main `NOTES.md` with changes & other details
+* run the xcdl scripts to prepare yotta
+
+```
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js generate-module
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-readme
+```
 * with GitHub Desktop, commit to `xpack`, using **add xpack.json and .xcdl.json** as message
 
 Add tests:
@@ -105,4 +111,3 @@ v2.6.0
 ```
 
 Enter tags in chronological order, oldest first, otherwise GitHub will show them in bad order.
-
