@@ -83,7 +83,7 @@ yotta_targets/
 * run the xcdl scripts to prepare yotta
 
 ```
-/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js generate-module
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-module
 /Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-readme
 ```
 * with GitHub Desktop, commit to `xpack`, using **add xpack.json and .xcdl.json** as message
