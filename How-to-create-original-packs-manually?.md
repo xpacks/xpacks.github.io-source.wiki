@@ -91,7 +91,6 @@ yotta_targets/
 ## Add content
 
 * with Eclipse, add the `include/XXX` and `src` folders, and populate with files
-* with GitHub Desktop, commit to `xpack` using **add content** as message
 
 ## Add tests
 
@@ -100,10 +99,10 @@ yotta_targets/
 * add file `scripts/run-tests.sh`
 * run tests (see README.md for details)
 * adjust sources, if needed
-* with GitHub Desktop, commit to `xpack` using **add tests** as message
 
 ## Publish the branch
 
+* with GitHub Desktop, commit to `xpack` using **add content and tests** as message
 * with GitHub Desktop, select `xpack` and click Publish, to push the commits
 * with a browser, at GitHub project → Settings, configure `xpack` as **Default branch**.
 
