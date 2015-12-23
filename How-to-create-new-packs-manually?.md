@@ -8,7 +8,7 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Create the package
 
-* with a browser, at GitHub, ([µOS++ IIIe](https://github.com/micro-os-plus) or [xPacks](https://github.com/xpacks))
+* with a browser, at GitHub, ([µOS++](https://github.com/micro-os-plus) or [xPacks](https://github.com/xpacks))
   * create a new repository
   * enter Description
   * select Public
