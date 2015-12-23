@@ -99,8 +99,8 @@ yotta_targets/
 
 ## Add tests
 
-* with Eclipse, add folder `test`
-* create tests, describe them in `test/README.md`
+* with Eclipse, add folder `tests`
+* create tests, describe them in `tests/README.md`
 * add file `scripts/run-tests.sh`
 * run tests (see README.md for details)
 * adjust sources, if needed
