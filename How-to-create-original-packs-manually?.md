@@ -8,7 +8,7 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Create the package
 
-* with a browser, at GitHub, 
+* with a browser, at GitHub, ([µOS++](https://github.com/micro-os-plus) or [xPacks](https://github.com/xpacks))
   * create a new repository
   * enter Description
   * select Public
@@ -18,7 +18,7 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Add to SourceTree 
 
-* with Finder, go to `xpacks-repo.git`, navigate down and create a new folder `XXX-xpack`
+* with Finder, go to `micro-os-plus-iii.git`, navigate down and create a new folder `XXX-xpack`
 * with SourceTree, Repository → Add Submodule, from GitHub URL to new folder
 
 ## Add to GitHub Desktop 
