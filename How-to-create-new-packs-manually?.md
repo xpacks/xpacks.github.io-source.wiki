@@ -18,20 +18,6 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Add to SourceTree 
 
-SourceTree is required:
-
-* to manage submodules
-* to do selective merges 
-* ocasionaly for features like _Amend last commit_
-
-On first run:
-
-* in the Repository Browser, create New Group **µOS++**
-* select the corresponding group
-* New Repository → Clone from URL: https://github.com/micro-os-plus/micro-os-plus-iii.git
-
-For each new repository:
-
 * with Finder, go to `micro-os-plus-iii.git`, navigate down and create a new folder `XXX-xpack`
 * with SourceTree, Repository → Add Submodule, from GitHub URL to new folder
 
@@ -52,11 +38,7 @@ switch to the `xpack` branch to get the project files.
  
 ```
 .DS_Store
-.cproject
-.project
 .settings/
-.yotta.json
-NOTICE.md
 Thumbs.db
 build/
 upload.tar.gz
@@ -98,15 +80,6 @@ Iterate through all existing versions, in chronological order.
 
 * with GitHub Desktop, select the `master` branch
 * with GitHub Desktop, add branch `xpack` and switch to it
-* with Eclipse, edit the `.gitignore` to add
-
-```
-.yotta.json
-upload.tar.gz
-build/
-yotta_targets/
-yotta_modules/
-```
 * with Eclipse, **File** → **New** → **Project** 
   * Project name: XXX-xpack
   * Disable Use default location
@@ -114,7 +87,22 @@ yotta_modules/
   * Next
   * Finish
 * with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
-* with Eclipse, delete the newly created project (without deleting files), further edits will go via the `xpacks-repo` project
+* with Eclipse, delete the newly created project (without deleting files), further edits will go via the `micro-os-plus-iii` project
+* with Eclipse, edit the `.xpack_gitignore` to add
+
+```
+.DS_Store
+.cproject
+.project
+.settings/
+.yotta.json
+NOTICE.md
+Thumbs.db
+build/
+upload.tar.gz
+yotta_modules/
+yotta_targets/
+```
 
 Merge the oldest original version:
 
