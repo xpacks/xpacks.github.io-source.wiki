@@ -1,4 +1,4 @@
-# How to create new packs manually?
+# How to manually create new packs with third party code?
 
 These are the recommended steps to create packages and to recreate the repository for original code distributed as archives.
 
