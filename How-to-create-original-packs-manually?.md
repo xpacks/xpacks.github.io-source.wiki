@@ -42,6 +42,7 @@ switch to the `xpack` branch to get the project files.
 .yotta.json
 Thumbs.db
 build/
+test-*/
 upload.tar.gz
 yotta_modules/
 yotta_targets/
