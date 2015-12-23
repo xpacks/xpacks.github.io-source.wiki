@@ -26,13 +26,13 @@ SourceTree is required:
 
 On first run:
 
-* in the Repository Browser, create New Group **xPacks**
-* select the xPacks group
-* New Repository → Clone from URL: https://github.com/xpacks/xpacks-repo.git
+* in the Repository Browser, create New Group **µOS++**
+* select the corresponding group
+* New Repository → Clone from URL: https://github.com/micro-os-plus/micro-os-plus-iii.git
 
 For each new repository:
 
-* with Finder, go to `xpacks-repo.git`, navigate down and create a new folder `XXX-xpack`
+* with Finder, go to `micro-os-plus-iii.git`, navigate down and create a new folder `XXX-xpack`
 * with SourceTree, Repository → Add Submodule, from GitHub URL to new folder
 
 ## Add to GitHub Desktop 
@@ -52,9 +52,18 @@ switch to the `xpack` branch to get the project files.
  
 ```
 .DS_Store
-Thumbs.db
+.cproject
+.project
 .settings/
+.yotta.json
+NOTICE.md
+Thumbs.db
+build/
+upload.tar.gz
+yotta_modules/
+yotta_targets/
 ```
+
 * with GitHub Desktop, commit, with message **update master README**
 * with GitHub Desktop, Sync (to push the `master` branch)
 
