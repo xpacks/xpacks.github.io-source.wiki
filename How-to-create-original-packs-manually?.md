@@ -72,13 +72,17 @@ yotta_targets/
 .project
 .settings/
 .yotta.json
+Debug
 NOTICE.md
+Release
+test-*/
 Thumbs.db
 build/
 upload.tar.gz
 yotta_modules/
 yotta_targets/
 ```
+
 * add `.xcdl.json` (copy from another project and edit)
 * update main `NOTES.md` with changes & other details
 * run the xcdl scripts to prepare yotta
