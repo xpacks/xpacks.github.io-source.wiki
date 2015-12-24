@@ -186,7 +186,7 @@ bash scripts/generate-xpdsc.sh
 
 ## For all subsequent versions
 
-* with SourceTree, on `xpack`, merge the next commit from the `originals` branch
+* with SourceTree, on `xpack`, merge the next commit from the `master` or `originals` branch
 * resolve conflicts, if necessary
 * commit to `xpack`
 * re-run tests, adjust sources, if needed
