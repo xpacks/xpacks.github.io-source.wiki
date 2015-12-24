@@ -86,7 +86,7 @@ Iterate through all existing versions, in chronological order.
   * select `XXX-xpack` folder
   * Next
   * Finish
-* with GitHub Desktop, commit to `xpack` using _make Eclipse project_ as message
+* with GitHub Desktop, commit to `xpack` using **make Eclipse project** as message
 * with Eclipse, delete the newly created project (without deleting files), further edits will go via the `micro-os-plus-iii` project
 * with Eclipse, edit the `.xpack_gitignore` to add
 
