@@ -32,7 +32,20 @@ If the project has a Git repository, add it as origin and pull the `master` bran
 * with SourceTree, Repository → Repository Settings... → Add
   * Remote name: the project name (like lwIP)
   * URL: the Git URL
-*  with SourceTree, pull the remote `master` branch as `master`
+
+* add the following to `.gitignore`:
+ 
+```
+.DS_Store
+.settings/
+Thumbs.db
+build/
+upload.tar.gz
+yotta_modules/
+yotta_targets/
+```
+
+* with SourceTree, pull the remote `master` branch as `master`
 * push `master` to GitHub origin
 
 ## The project has not a Git repository
@@ -107,7 +120,7 @@ Iterate through all existing versions, in chronological order.
 
 ## Merge the oldest original version
 
-* with SourceTree, on `xpack`, merge the first commit from the `originals` branch
+* with SourceTree, on `xpack`, merge the first commit of interest (from the `master` or `originals` branch)
 * resolve conflicts, if necessary
 * commit to `xpack`
 * add `xpack.json` (copy from another project and edit)
