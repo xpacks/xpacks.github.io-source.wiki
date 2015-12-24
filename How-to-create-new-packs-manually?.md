@@ -165,10 +165,11 @@ bash scripts/generate-xpdsc.sh
 * run the xcdl scripts to prepare yotta
 
 ```
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-module
 /Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-readme
 ```
 
-* commit to `xpack`
+* commit to `xpack` using **update module version** as message
 
 ## Publish the branch
 
