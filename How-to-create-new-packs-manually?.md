@@ -204,6 +204,9 @@ bash scripts/generate-xpdsc.sh
 ## Publish the branch
 
 * with GitHub Desktop, select `xpack` and click Publish, to push the commits
+
+## Change default branch to `xpack`
+
 * with a browser, at GitHub project → Settings, configure `xpack` as **Default branch**.
 
 ## Add tags
