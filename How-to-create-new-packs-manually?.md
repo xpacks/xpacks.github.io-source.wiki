@@ -25,11 +25,21 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 * with GitHub Desktop, Add → select folder `XXX-xpack`
 
-## Populate the `master` branch
+## The project has a Git Repository
 
 If the project has a Git repository, add it as origin and pull the `master` branch.
 
-If not, create an empty `master` branch:
+* with SourceTree, Repository → Repository Settings... → Add
+  * Remote name: the project name (like lwIP)
+  * URL: the Git URL
+*  with SourceTree, pull the remote `master` branch as `master`
+* push `master` to GitHub origin
+
+## The project has not a Git repository
+
+## Populate the `master` branch
+
+To be prepared in case the project will have a Git repository in the future, create an empty `master` branch:
 
 * with Eclipse, open the `XXX-xpack` folder, to edit files
 * with Eclipse, edit `README.md`
@@ -53,7 +63,7 @@ yotta_targets/
 * with GitHub Desktop, commit, with message **update master README**
 * with GitHub Desktop, Sync (to push the `master` branch)
 
-## Create the `originals` branch
+### Create the `originals` branch
 
 If the project does not have a Git repository, recreate its history from existing archives; use a separate branch named `originals`.
 
@@ -62,7 +72,7 @@ If the project does not have a Git repository, recreate its history from existin
 * with Eclipse, in `originals`, create a new folder `scripts`
 * with Eclipse, create `scripts/prepare.sh` (or copy from existing package); this script should download, filter and prepare the original branch
 
-## Prepare the original files
+### Prepare the original files
 
 * verify (update on subsequent runs) the VERSION definition in the script;
 * with a Terminal, in the package folder, run the script 
@@ -72,19 +82,19 @@ bash scripts/prepare.sh
 ```
 * with Eclipse, check the `README.md` (created by the script); if not ok, update the script and rerun;
 
-## Commit the original files
+### Commit the original files
 
 * with GitHub Desktop, commit to the `originals` branch; use full archive name as commit message.
 
 Iterate through all existing versions, in chronological order.
 
-## Publish the `originals` branch
+### Publish the `originals` branch
 
 * with GitHub Desktop, select `originals` and click Publish, to push commits
 
 ## Create `xpack` & customise package
 
-* with GitHub Desktop, select the `master` branch
+* with GitHub Desktop, select the `master` branch, the initial commit
 * with GitHub Desktop, add branch `xpack` and switch to it
 * with Eclipse, **File** → **New** → **Project** 
   * Project name: XXX-xpack
