@@ -27,6 +27,10 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Populate the `master` branch
 
+If the project has a Git repository, add it as origin and pull the `master` branch.
+
+If not, create an empty `master` branch:
+
 * with Eclipse, open the `XXX-xpack` folder, to edit files
 * with Eclipse, edit `README.md`
 
