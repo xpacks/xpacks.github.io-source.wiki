@@ -109,6 +109,9 @@ yotta_targets/
 
 * with GitHub Desktop, commit to `xpack` using **add content and tests** as message
 * with GitHub Desktop, select `xpack` and click Publish, to push the commits
+
+## Change default branch to `xpack`
+
 * with a browser, at GitHub project → Settings, configure `xpack` as **Default branch**.
 
 ## Add tags
