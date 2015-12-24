@@ -37,7 +37,7 @@ If the project has a Git repository, add it as origin and pull the `master` bran
 
 ## The project has not a Git repository
 
-## Populate the `master` branch
+### Populate the `master` branch
 
 To be prepared in case the project will have a Git repository in the future, create an empty `master` branch:
 
