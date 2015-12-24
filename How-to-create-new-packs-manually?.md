@@ -96,7 +96,10 @@ Iterate through all existing versions, in chronological order.
 .project
 .settings/
 .yotta.json
+Debug
 NOTICE.md
+Release
+test-*/
 Thumbs.db
 build/
 upload.tar.gz
