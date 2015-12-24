@@ -190,6 +190,7 @@ bash scripts/generate-xpdsc.sh
 * resolve conflicts, if necessary
 * commit to `xpack`
 * re-run tests, adjust sources, if needed
+* update version in `xpack.json` 
 * update `NOTES.md` with tests & other details
 * run the xcdl scripts to prepare yotta
 
