@@ -161,7 +161,13 @@ bash scripts/generate-xpdsc.sh
 * resolve conflicts, if necessary
 * commit to `xpack`
 * re-run tests, adjust sources, if needed
-* update main `README.md` with changes & other details
+* update `NOTES.md` with tests & other details
+* run the xcdl scripts to prepare yotta
+
+```
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-readme
+```
+
 * commit to `xpack`
 
 ## Publish the branch
