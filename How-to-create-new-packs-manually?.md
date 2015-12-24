@@ -55,6 +55,8 @@ yotta_targets/
 
 ## Create the `originals` branch
 
+If the project does not have a Git repository, recreate its history from existing archives; use a separate branch named `originals`.
+
 * with GitHub Desktop, select the `master` branch
 * with GitHub Desktop, add branch `originals`
 * with Eclipse, in `originals`, create a new folder `scripts`
