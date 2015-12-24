@@ -88,6 +88,14 @@ Iterate through all existing versions, in chronological order.
   * Finish
 * with GitHub Desktop, commit to `xpack` using **make Eclipse project** as message
 * with Eclipse, delete the newly created project (without deleting files), further edits will go via the `micro-os-plus-iii` project
+
+## Merge the oldest original version
+
+* with SourceTree, on `xpack`, merge the first commit from the `originals` branch
+* resolve conflicts, if necessary
+* commit to `xpack`
+* add `xpack.json` (copy from another project and edit)
+* add LICENSE.txt (or .pdf), if needed
 * with Eclipse, edit the `.xpack_gitignore` to add
 
 ```
@@ -107,43 +115,47 @@ yotta_modules/
 yotta_targets/
 ```
 
-Merge the oldest original version:
-
-* with SourceTree, on `xpack`, merge the first commit from the `originals` branch
-* resolve conflicts, if necessary
-* commit to `xpack`
-* add `xpack.json` (copy from another project and edit)
-* add LICENSE.txt (or .pdf), if needed
 * add `.xcdl.json` (copy from another project and edit)
-* update main `README.md` with changes & other details
+* update main NOTES.md with changes & other details
+* run the xcdl scripts to prepare yotta
+
+```
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-module
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-readme
+```
+
 * with GitHub Desktop, commit to `xpack`, using **add xpack.json and .xcdl.json** as message
 
-For CMSIS packs:
+## Special note for CMSIS packs
 
 * add `generate-vectors.sh` (copy from another project and edit)
 * with Terminal, run 
+
 ```
 bash scripts/generate-vectors.sh
 ```
+
 * with Eclipse, update main `README.md` with details about vectors
 * add `generate-xpdsc.sh` (copy from another project and edit)
-* with Terminal, run 
+* with Terminal, run
+ 
 ```
 bash scripts/generate-xpdsc.sh
 ```
+
 * with Eclipse, add `cmsis_device.h` (copy from another project and edit)
 * with GitHub Desktop, commit to `xpack` using **add vectors and xpdsc.json** as message
 
-Add tests:
+## Add tests
 
-* add folder `test`
-* create tests, describe them in `test/README.md`
+* add folder `tests`
+* create tests, describe them in `tests/README.md`
 * add file `scripts/run-tests.sh`
 * run tests (see README.md for details)
 * adjust sources, if needed
 * with GitHub Desktop, commit to `xpack` using **add tests** as message
 
-For all subsequent versions:
+## For all subsequent versions
 
 * with SourceTree, on `xpack`, merge the next commit from the `originals` branch
 * resolve conflicts, if necessary
