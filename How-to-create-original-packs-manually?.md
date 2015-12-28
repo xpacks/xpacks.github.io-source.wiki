@@ -75,9 +75,9 @@ yotta_targets/
 .settings/
 .yotta.json
 Debug/
-NOTICE.md
 Release/
 test-*/
+NOTICE.md
 Thumbs.db
 build/
 upload.tar.gz
