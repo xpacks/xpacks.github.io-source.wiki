@@ -72,9 +72,9 @@ yotta_targets/
 .project
 .settings/
 .yotta.json
-Debug
+Debug/
 NOTICE.md
-Release
+Release/
 test-*/
 Thumbs.db
 build/
