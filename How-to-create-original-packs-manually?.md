@@ -18,8 +18,8 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Add to SourceTree 
 
-* with Finder, go to `micro-os-plus-iii.git`, navigate down and create a new folder `XXX-xpack`
-* with SourceTree, Repository → Add Submodule, from GitHub URL to new folder
+* with Finder, go to `micro-os-plus-iii.git`, navigate down and create a new folder `XXX-xpack` (can be done directly in SourceTree)
+* with SourceTree, Repository → Add Submodule, from GitHub URL to the new folder
 
 ## Add to GitHub Desktop 
 
