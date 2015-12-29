@@ -50,7 +50,7 @@ yotta_modules/
 yotta_targets/
 ```
 * with GitHub Desktop, commit, with message **update master README**
-* with GitHub Desktop, Sync (to push the `master` branch)
+* with GitHub Desktop, **Sync** (to push the `master` branch)
 
 ## Create `xpack` & add custom content
 
@@ -110,7 +110,7 @@ yotta_targets/
 ## Publish the branch
 
 * with GitHub Desktop, commit to `xpack` using **add content and tests** as message
-* with GitHub Desktop, select `xpack` and click Publish, to push the commits
+* with GitHub Desktop, select `xpack` and click **Publish**, to push the commits
 
 ## Change default branch to `xpack`
 
@@ -122,6 +122,7 @@ Using the [Semantic Versioning](http://semver.org) syntax, preferably with the o
 
 ```
 v2.6.0
+v1.2.3-1
 ```
 
 Enter tags in chronological order, oldest first, otherwise GitHub will show them in bad order.
