@@ -131,7 +131,7 @@ Iterate through all existing versions, in chronological order.
 * resolve conflicts, if necessary
 * commit to `xpack`
 * add `xpack.json` (copy from another project and edit)
-* add LICENSE.txt (or .pdf), if needed
+* add LICENSE.txt (or .pdf), if needed (use `LicenseRef-LICENSE.txt`)
 * with Eclipse, edit the `.xpack_gitignore` to add
 
 ```
