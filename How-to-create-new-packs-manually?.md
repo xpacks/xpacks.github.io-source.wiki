@@ -38,8 +38,12 @@ If the project has a Git repository, add it as origin and pull the `master` bran
 ```
 .DS_Store
 .settings/
+.yotta.json
 Thumbs.db
 build/
+Debug/
+Release/
+test-*/
 upload.tar.gz
 yotta_modules/
 yotta_targets/
@@ -66,8 +70,12 @@ switch to the `xpack` branch to get the project files.
 ```
 .DS_Store
 .settings/
+.yotta.json
 Thumbs.db
 build/
+Debug/
+Release/
+test-*/
 upload.tar.gz
 yotta_modules/
 yotta_targets/
@@ -97,7 +105,7 @@ bash scripts/prepare.sh
 
 ### Commit the original files
 
-* with GitHub Desktop, commit to the `originals` branch; use full archive name as commit message.
+* with GitHub Desktop, commit to the `originals` branch; use full **archive name** as commit message.
 
 Iterate through all existing versions, in chronological order.
 
@@ -107,16 +115,15 @@ Iterate through all existing versions, in chronological order.
 
 ## Create `xpack` & customise package
 
-* with SourceTree, select the `master` branch, the initial commit
+* with SourceTree (not GitHub Desktop!), select the `master` branch, the initial commit
 * with SourceTree, add branch `xpack` and switch to it
-* with Eclipse, **File** → **New** → **Project** 
+* with Eclipse, **File** → **New** → **C/C++ Project** 
   * Project name: XXX-xpack
   * Disable Use default location
   * select `XXX-xpack` folder
   * Next
   * Finish
 * with GitHub Desktop, commit to `xpack` using **make Eclipse project** as message
-* with Eclipse, delete the newly created project (without deleting files), further edits will go via the `micro-os-plus-iii` project
 
 ## Merge the oldest original version
 
@@ -133,10 +140,10 @@ Iterate through all existing versions, in chronological order.
 .project
 .settings/
 .yotta.json
-Debug
-NOTICE.md
-Release
+Debug/
+Release/
 test-*/
+NOTICE.md
 Thumbs.db
 build/
 upload.tar.gz
@@ -175,6 +182,10 @@ bash scripts/generate-xpdsc.sh
 * with Eclipse, add `cmsis_device.h` (copy from another project and edit)
 * with GitHub Desktop, commit to `xpack` using **add vectors and xpdsc.json** as message
 
+## Add content
+
+* with Eclipse, add the `include/XXX` and `src` folders, and populate with additional files
+
 ## Add tests
 
 * add folder `tests`
@@ -182,7 +193,10 @@ bash scripts/generate-xpdsc.sh
 * add file `scripts/run-tests.sh`
 * run tests (see README.md for details)
 * adjust sources, if needed
-* with GitHub Desktop, commit to `xpack` using **add tests** as message
+
+## Publish the branch
+
+* with GitHub Desktop, commit to `xpack` using **add contents and tests** as message
 
 ## For all subsequent versions
 
