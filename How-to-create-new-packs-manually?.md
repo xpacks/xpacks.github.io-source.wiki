@@ -115,8 +115,8 @@ Iterate through all existing versions, in chronological order.
 
 ## Create `xpack` & customise package
 
-* with SourceTree (not GitHub Desktop!), select the `master` branch, the initial commit
-* with SourceTree, add branch `xpack` and switch to it
+* with GitHub Desktop, select the `master` branch
+* with GitHub Desktop, add branch `xpack` and switch to it
 * with Eclipse, **File** → **New** → **C/C++ Project** 
   * Project name: XXX-xpack
   * Disable Use default location
