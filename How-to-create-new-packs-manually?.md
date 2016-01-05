@@ -82,7 +82,7 @@ yotta_targets/
 ```
 
 * with GitHub Desktop, commit, with message **update master README**
-* with GitHub Desktop, Sync (to push the `master` branch)
+* with GitHub Desktop, **Sync** (to push the `master` branch)
 
 ### Create the `originals` branch
 
@@ -111,7 +111,7 @@ Iterate through all existing versions, in chronological order.
 
 ### Publish the `originals` branch
 
-* with GitHub Desktop, select `originals` and click Publish, to push commits
+* with GitHub Desktop, select `originals` and click **Publish**, to push commits
 
 ## Create `xpack` & customise package
 
@@ -217,7 +217,7 @@ bash scripts/generate-xpdsc.sh
 
 ## Publish the branch
 
-* with GitHub Desktop, select `xpack` and click Publish, to push the commits
+* with GitHub Desktop, select `xpack` and click **Publish**, to push the commits
 
 ## Change default branch to `xpack`
 
