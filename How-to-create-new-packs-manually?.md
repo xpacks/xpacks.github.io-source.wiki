@@ -239,6 +239,7 @@ Enter tags in chronological order, oldest first, otherwise GitHub will show them
 ### Update originals
 
 * with GitHub Desktop, select the `originals` branch
+* with Atom, edit the `scripts/prepare.sh` script to refer to the new version
 * with a Terminal, in the package folder, run the script 
 
 ```
