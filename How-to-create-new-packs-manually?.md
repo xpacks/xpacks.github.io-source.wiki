@@ -233,9 +233,61 @@ v2.6.0
 
 Enter tags in chronological order, oldest first, otherwise GitHub will show them in bad order.
 
+
+## With each new version
+
+### Update originals
+
+* with GitHub Desktop, select the `originals` branch
+
+* with a Terminal, in the package folder, run the script 
+bash scripts/prepare.sh
+
+* with Eclipse, check the README.md (created by the script); if not ok, update the script and rerun
+
+* with GitHub Desktop, commit to the originals branch; use full **archive name** as commit message
+
+* with GitHub Desktop, select the `originals` branch and click **Sync**, to push the commits
+
+
+### Merge originals into xpack
+
+* with SourceTree, on the `xpack` branch, merge the latest commit (from the master or originals branch)
+
+* resolve conflicts, if necessary
+* commit to xpack
+
+### For CMSIS packs
+
+* with Terminal, run 
+
+```
+bash scripts/generate-vectors.sh
+bash scripts/generate-xpdsc.sh
+```
+
+### For yotta packages
+
+* run the xcdl scripts to prepare yotta
+
+```
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-module
+/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-readme
+```
+
+### Publish
+
+* with GitHub Desktop, commit to xpack using **update to new original version**
+
+* with GitHub Desktop, select xpack and click **Sync**, to push the commits
+
+* with SourceTree, add tag, and push to GitHub
+
+
 ## Vendor archives
 
 These are some locations where to find archives with original code:
 
-* at Keil, URLs like http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.6.0.pack, for CMSIS Packs
+* the list of latest packs is available from [keil.com](https://www.keil.com/dd2/pack/)
+* specific packs have URLs like http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.6.0.pack, for CMSIS Packs
 * [µOS++ - Vendor Archives](https://sourceforge.net/projects/micro-os-plus/files/Vendor%20Archives/)
