@@ -239,21 +239,19 @@ Enter tags in chronological order, oldest first, otherwise GitHub will show them
 ### Update originals
 
 * with GitHub Desktop, select the `originals` branch
-
 * with a Terminal, in the package folder, run the script 
+
+```
 bash scripts/prepare.sh
+```
 
 * with Eclipse, check the README.md (created by the script); if not ok, update the script and rerun
-
 * with GitHub Desktop, commit to the originals branch; use full **archive name** as commit message
-
 * with GitHub Desktop, select the `originals` branch and click **Sync**, to push the commits
-
 
 ### Merge originals into xpack
 
 * with SourceTree, on the `xpack` branch, merge the latest commit (from the master or originals branch)
-
 * resolve conflicts, if necessary
 * commit to xpack
 
@@ -278,11 +276,8 @@ bash scripts/generate-xpdsc.sh
 ### Publish
 
 * with GitHub Desktop, commit to xpack using **update to new original version**
-
 * with GitHub Desktop, select xpack and click **Sync**, to push the commits
-
 * with SourceTree, add tag, and push to GitHub
-
 
 ## Vendor archives
 
