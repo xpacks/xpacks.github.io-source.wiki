@@ -63,7 +63,7 @@ yotta_targets/
   * Next
   * Finish
 * with GitHub Desktop, commit to `xpack` using **make Eclipse project** as message
-* with Eclipse, delete the newly created project (without deleting files), further edits will go via the `micro-os-plus-iii` project
+* with Eclipse, delete the newly created project (without deleting files), further edits will go via the `micro-os-plus-iii-tree` project
 * add `xpack.json` (copy from another project and edit)
 * add COPYING, COPYING.LESSER, or LICENSE (LICENSE.pdf), if needed
 * add `.xpack_ignore` (copy from another project and edit)
