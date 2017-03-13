@@ -1,13 +1,21 @@
 # Prerequisites
 
-## Eclipse repo project
+## Node.js
 
-* with a browser, at GitHub, clone `xpacks/repo` to GitHub Desktop
-* open the project with Eclipse; later on all edits from Eclipse will be done via this project
+[Node.js](https://nodejs.org/) (or simply 'Node') is an ECMAScript run-time environment that also comes with a nice package manager, [npm](https://www.npmjs.com).
+
+It is recommended to install the **Current** version of Node.js; separate install packages are available for all major platforms.
+
+
+## GitHub Desktop
+
+[GitHub Desktop](https://desktop.github.com) is a graphical tool to manage HitHub repositories. It is very convenient for simple tasks and for creating GitHub Pull Requests, but is quite limited for more advanced features.
 
 ## SourceTree 
 
-SourceTree is required:
+[SourceTree](https://www.sourcetreeapp.com) is a graphical tool to manage Git and Hg repositories on macOS and Windows. It provides access to most of the advanced Git features.
+
+In the xPack context, SourceTree can be helpful to:
 
 * to manage submodules
 * to do selective merges 
@@ -17,7 +25,6 @@ On first run:
 
 * in the Repository Browser, create New Group **xPacks**
 * select the xPacks group
-* New Repository → Clone from URL: https://github.com/xpacks/xpacks-repo.git
 
 ## Git global config
 
@@ -25,10 +32,12 @@ On first run:
 
 Be sure CRLFs are removed during commit. For this, on OS X and Linux, set `core.autocrlf` to `input` (`true` on Windows):
 
-  ```
-git config --global core.autocrlf input
-# Configure Git on OS X or Linux to properly handle line endings
+macOS and GNU/Linux configuration:
+```
+$ git config --global core.autocrlf input
+```
 
-git config --global core.autocrlf true
-# Configure Git on Windows to properly handle line endings
+Windows configuration:
+```
+$ git config --global core.autocrlf true
 ```
