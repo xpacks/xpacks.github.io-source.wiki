@@ -85,6 +85,9 @@ Release/
 test-*/
 build/
 
+# Visual Studio Code
+.vscode/
+
 # end
 ```
 
