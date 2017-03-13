@@ -94,7 +94,7 @@ With GitHub Desktop:
 * in the **Summary** field, enter **.gitignore: add npm & Eclipse specifics**
 * click the **Commit to master** button
 
-## Check/Edit the LICENSE file
+## Check/edit the LICENSE file
 
 The automatically generated `LICENSE` file already includes the user name as the copyright owner. When the project is owned by an organisation, the name refers to the organisation. Probably this is not exactly what you need, and you might prefer to have your name in the copyright notice.
 
