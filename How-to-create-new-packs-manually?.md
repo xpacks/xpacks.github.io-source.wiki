@@ -9,79 +9,104 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 ## Create the package
 
 * with a browser, at GitHub, ([µOS++](https://github.com/micro-os-plus) or [xPacks](https://github.com/xpacks))
-  * create a new repository
-  * enter Description
-  * select Public
-  * with Initialize this repository with a README
-  * click Create Repository
-* in GitHub Settings, remove Wikis
+  * click the green **New** button to create a new repository
+  * enter **Description** (like "An xPack with ...")
+  * select **Public**
+  * enable **Initialize this repository with a README**
+  * select **Add .gitignore: C++** 
+  * select **Add a license: MIT License**; this is the license of choice for xPacks, but any other license of your choice is also ok
+  * click the **Create Repository** button
+* select the GitHub Setting
+  * in the **Features** section, disable the **Wikis** option
+
+## Clone the repository to a local folder
+
+On macOS and Windows, the easiest way is with GitHub Desktop.
+
+In the GitHub web interface:
+
+* select the project
+* click the **Clone or download** button; this will open a small **Clone to HTTPS** window
+* click the **Open in Desktop** button
+* in GitHub Desktop
+  * create a folder where to store all xPacks (preferably named `xpacks`)
+  * select it
+  * add `.git` to the name proposed in the **Clone As:** field, to read something like `<project>.git`
+  * click the Clone button
+
+On GNU/Linux:
+
+* click the **Clone or download** button; this will open a small **Clone to HTTPS** window
+* click the **Copy** icon, or explicitly copy the URL 
+* in a terminal window, in a place of our choice, create a folder to store all xPacks (preferably named `xpacks`):
+
+```
+$ mkdir -p xpacks
+$ cd xpacks
+$ git clone https://github.com/<user>/<project>.git <project>.git
+```
 
 ## Add to SourceTree 
 
-* with Finder, go to `micro-os-plus-iii-tree.git`, navigate down and create a new folder `XXX-xpack` (can be done directly in SourceTree)
-* with SourceTree, Repository → Add Submodule, from GitHub URL to new folder
+With SourceTree
+* select the xPacks group
+* click the **+ New Repository** button
+* in the menu, select *Add Existing Local Repository**
+* navigate the filesystem and select the `<project>.git` folder
+* click the **Open** button
 
-## Add to GitHub Desktop 
+## Edit the .gitignore file
 
-* with GitHub Desktop, Add → select folder `XXX-xpack`
-
-## The project has a Git Repository
-
-If the project has a Git repository, add it as origin and pull the `master` branch.
-
-* with SourceTree, Repository → Repository Settings... → Add
-  * Remote name: the project name (like lwIP)
-  * URL: the Git URL
+With the editor of your choice (with my known reluctance for Microsoft programs, my favourite is [Visual Studio Code)(https://code.visualstudio.com):
 
 * add the following to `.gitignore`:
  
 ```
-.DS_Store
-.settings/
-.yotta.json
+# npm/xpm
+*.tgz
+node_modules/
+xpacks/
+package/
+
+# Windows
 Thumbs.db
-build/
+
+# macOS
+.DS_Store
+
+# Eclipse
+.settings/
 Debug/
 Release/
 test-*/
-upload.tar.gz
-yotta_modules/
-yotta_targets/
+build/
+
+# end
 ```
 
-* with SourceTree, pull the remote `master` branch as `master`
-* push `master` to GitHub origin
+With GitHub Desktop:
 
-## The project has not a Git repository
+* select the `.gitignore` file
+* in the **Summary** field, enter **update .gitignore**
+* click the **Commit to master** button
 
-### Populate the `master` branch
+## Edit the master README.md file
 
-To be prepared in case the project will have a Git repository in the future, create an empty `master` branch:
+Since xPacks with 3rd party content may use the `master` branch for the original content, it is recommended to use an `xpack` branch for the actual xPack content.
 
-* with Eclipse, open the `XXX-xpack` folder, to edit files
-* with Eclipse, edit `README.md`
+To warn users about this configuration, edit the `README.md` file and replace its entire content with:
 
 ```
 This project does not use the `master` branch, please
 switch to the `xpack` branch to get the project files.
 ```
-* with Eclipse, create an `.gitignore` with the following content:
- 
-```
-.DS_Store
-.settings/
-.yotta.json
-Thumbs.db
-build/
-Debug/
-Release/
-test-*/
-upload.tar.gz
-yotta_modules/
-yotta_targets/
-```
 
-* with GitHub Desktop, commit, with message **update master README**
+With GitHub Desktop:
+
+* select the `README.md` file
+* in the **Summary** field, enter **update master README**
+* click the **Commit to master** button
+
 * with GitHub Desktop, **Sync** (to push the `master` branch)
 
 ### Create the `originals` branch
