@@ -213,14 +213,23 @@ If the license is not a standard one, provide the text in a `LICENSE` file and u
 
 ## Edit the README.md file with actual content
 
+With the editor of your choice:
+
 * **do not start with H1**, since it is not shown by the npm server; H2 is ok
 * after the main title, copy the project description
 * explain how to install the xPack; for `npm` it is more or less redundant, but when `xpm` will be available, it is important to mention it (like `npm install @ilg/segger-jlink-rtos-plugin-sdk`)
 * in the License section, use 'The original content is released under the MIT License, with all rights reserved to Liviu Ionescu.'
 
+With GitHub Desktop:
+
+* select the `README.md` file
+* in the **Summary** field, enter **README.md: preliminary content**
+* click the **Commit to xpack** button
+* click the **Sync** button (to push the `xpack` branch to the server)
+
 ## Add initial release tag
 
-With SourceTree
+With SourceTree:
 
 * select the main menu, **Repository** **Tag...**
 * select the **Add Tag** tab
