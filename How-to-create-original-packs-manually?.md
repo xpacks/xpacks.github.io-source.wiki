@@ -211,6 +211,15 @@ If the license is not a standard one, provide the text in a `LICENSE` file and u
 { "license" : "SEE LICENSE IN <filename>" }
 ```
 
+## Add initial release tag
+
+With SourceTree
+
+* select the main menu, **Repository** **Tag...**
+* select the **Add Tag** tab
+* as **Tag Name:** enter v0.0.1 (or the actual version used)
+* click the **Push** button
+
 ## Publish the initial version to the npm registry
 
 ```
