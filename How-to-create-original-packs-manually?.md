@@ -218,6 +218,26 @@ $ cd <project>.git
 $ npm publish --access public
 ```
 
+## Add more content
+
+TODO
+
+With Eclipse:
+
+* create project
+* create `include` and `src` folders 
+
+## Bump version
+
+Depending on the 'disruption' degree, chose one of the following:
+
+```
+$ cd <project>.git
+$ npm version patch
+$ npm version minor
+$ npm version major
+```
+
 
 
 ---
