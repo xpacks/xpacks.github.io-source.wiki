@@ -192,10 +192,24 @@ With the editor of choice, open `package.json`.
   "config": {},
   "dependencies": {},
 ```
+* if the dependencies are known, enter them as an object:
+```
+  "dependencies": {
+    "@ilg/drtm": "latest"
+  },
+```
 * before the last definition, add an empty `xpack` object:
 ```
   "xpack": {}, 
 ``` 
+* remove the `#readme` from the end of the `"homepage"` URL definition
+
+If the license is not a standard one, provide the text in a `LICENSE` file and update the JSON to read:
+
+```
+{ "license" : "SEE LICENSE IN <filename>" }
+```
+
 
 
 ---
