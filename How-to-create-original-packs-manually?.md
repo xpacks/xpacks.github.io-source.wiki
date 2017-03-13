@@ -10,7 +10,7 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 * with a browser, at GitHub, select your account or one of your organisations (like [µOS++](https://github.com/micro-os-plus) or [xPacks](https://github.com/xpacks))
   * click the green **New** button to create a new repository
-  * enter **Description** (like "An xPack with ...")
+  * enter **Description** (like _An xPack with ..._)
   * select **Public**
   * enable **Initialize this repository with a README**
   * select **Add .gitignore: C++** 
