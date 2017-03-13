@@ -9,53 +9,140 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 ## Create the package
 
 * with a browser, at GitHub, ([µOS++](https://github.com/micro-os-plus) or [xPacks](https://github.com/xpacks))
-  * create a new repository
-  * enter Description
-  * select Public
-  * with Initialize this repository with a README
-  * click Create Repository
-* in GitHub Settings, remove Wikis
+  * click the green **New** button to create a new repository
+  * enter **Description** (like "An xPack with ...")
+  * select **Public**
+  * enable **Initialize this repository with a README**
+  * select **Add .gitignore: C++** 
+  * select **Add a license: MIT License**; this is the license of choice for xPacks, but any other license of your choice is also ok
+  * click the **Create Repository** button
+* select the GitHub Setting
+  * in the **Features** section, disable the **Wikis** option
+
+## Clone the repository to a local folder
+
+On macOS and Windows, the easiest way is with GitHub Desktop.
+
+In the GitHub web interface:
+
+* select the project
+* click the **Clone or download** button; this will open a small **Clone to HTTPS** window
+* click the **Open in Desktop** button
+* in GitHub Desktop
+  * create a folder where to store all xPacks (preferably named `xpacks`)
+  * select it
+  * add `.git` to the name proposed in the **Clone As:** field, to read something like `<project>.git`
+  * click the Clone button
+
+On GNU/Linux:
+
+* click the **Clone or download** button; this will open a small **Clone to HTTPS** window
+* click the **Copy** icon, or explicitly copy the URL 
+* in a terminal window, in a place of our choice, create a folder to store all xPacks (preferably named `xpacks`):
+
+```
+$ mkdir -p xpacks
+$ cd xpacks
+$ git clone https://github.com/<user>/<project>.git <project>.git
+```
 
 ## Add to SourceTree 
 
-* with Finder, go to `micro-os-plus-iii-tree.git`, navigate down and create a new folder `XXX-xpack` (can be done directly in SourceTree)
-* with SourceTree, Repository → Add Submodule, from GitHub URL to the new folder
+With SourceTree
+* select the xPacks group
+* click the **+ New Repository** button
+* in the menu, select *Add Existing Local Repository**
+* navigate the filesystem and select the `<project>.git` folder
+* click the **Open** button
 
-## Add to GitHub Desktop 
+## Edit the .gitignore file
 
-* with GitHub Desktop, Add → select folder `XXX-xpack`
+With the editor of your choice (with my known reluctance for Microsoft programs, my favourite is [Visual Studio Code)(https://code.visualstudio.com):
 
-## Populate the `master` branch
+* add the following to `.gitignore`:
+ 
+```
+# npm/xpm
+*.tgz
+node_modules/
+xpacks/
+package/
 
-* with Eclipse, open the `XXX-xpack` folder, to edit files
-* with Eclipse, edit `README.md`
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
+
+# Eclipse
+.settings/
+Debug/
+Release/
+test-*/
+build/
+
+# end
+```
+
+With GitHub Desktop:
+
+* select the `.gitignore` file
+* in the **Summary** field, enter **.gitignore: add npm & Eclipse specifics**
+* click the **Commit to master** button
+
+## Check/Edit the LICENSE file
+
+The automatically generated `LICENSE` file already includes the user name as the copyright owner. When the project is owned by an organisation, the name refers to the organisation. Probably this is not exactly what you need, and you might prefer to have your name in the copyright notice.
+
+Check and possibly adjust to match your LICENSE requirements.
+
+With GitHub Desktop:
+
+* select the `LICENSE` file
+* in the **Summary** field, enter **LICENSE: update user name**
+* click the **Commit to master** button
+
+## Edit the master README.md file
+
+Although for original xPacks there are no constraints on how to organise the branches, for consistency with xPacks that use 3rd party content, it is recommended to also use an `xpack` branch for the entire content.
+
+In this case, to warn users about this configuration, edit the `README.md` file and replace its entire content with:
 
 ```
 This project does not use the `master` branch, please
 switch to the `xpack` branch to get the project files.
 ```
-* with Eclipse, create an `.gitignore` with the following content:
+
+With GitHub Desktop:
+
+* select the `README.md` file
+* in the **Summary** field, enter **README: 'no master' notice**
+* click the **Commit to master** button
+* click the **Sync** button (to push the `master` branch to the server)
+
+## Create the `xpack` branch 
+
+With GitHub Desktop:
+
+* select the `master` branch
+* click the **Add a branch** button 
+* in the **Name** field, enter **xpack**
+* click the **Create Branch** button
+* click the **Publish** button
+
+With the GitHub web interface:
+
+(if necessary, in GitHub Desktop, select the project and right click **View on GitHub**)
+
+* select the **Settings** tab
+* select the **Branches** grouping
+* change the **Default branch** to `xpack`
+* click the **Update** button
+* click the **I understand, update the default branch** confirmation window
  
-```
-.DS_Store
-.settings/
-.yotta.json
-Thumbs.db
-build/
-Debug/
-Release/
-test-*/
-upload.tar.gz
-yotta_modules/
-yotta_targets/
-```
-* with GitHub Desktop, commit, with message **update master README**
-* with GitHub Desktop, **Sync** (to push the `master` branch)
 
-## Create `xpack` & add custom content
-
-* with GitHub Desktop, select the `master` branch
-* with GitHub Desktop, add branch `xpack` and switch to it
+---
+& add custom content
 * with Eclipse, **File** → **New** → **Project** 
   * Project name: XXX-xpack
   * Disable Use default location
