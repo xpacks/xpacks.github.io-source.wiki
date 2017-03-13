@@ -1,5 +1,13 @@
 # Prerequisites
 
+## A serious text editor
+
+The Notepad.exe does not count. Generally, Windows editors should be used with caution, since most of them are not very good in processing line terminators.
+
+There are many editors available, but one that supports syntax colouring for JSON and markdown files is prefered.
+
+Even with my known reluctance for Microsoft programs, my favourite is now [Visual Studio Code](https://code.visualstudio.com), and I recommend it, together with Eclipse for C/C++ files.
+
 ## Node.js
 
 [Node.js](https://nodejs.org/) (or simply 'Node') is an ECMAScript (also known as JavaScript) run-time environment that also comes with a nice package manager, [npm](https://www.npmjs.com).
