@@ -2,7 +2,7 @@
 
 ## Node.js
 
-[Node.js](https://nodejs.org/) (or simply 'Node') is an ECMAScript run-time environment that also comes with a nice package manager, [npm](https://www.npmjs.com).
+[Node.js](https://nodejs.org/) (or simply 'Node') is an ECMAScript (also known as JavaScript) run-time environment that also comes with a nice package manager, [npm](https://www.npmjs.com).
 
 It is recommended to install the **Current** version of Node.js; separate install packages are available for all major platforms.
 
