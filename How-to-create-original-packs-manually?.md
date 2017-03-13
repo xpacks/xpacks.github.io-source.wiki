@@ -51,7 +51,7 @@ $ git clone https://github.com/<user>/<project>.git <project>.git
 With SourceTree
 * select the xPacks group
 * click the **+ New Repository** button
-* in the menu, select *Add Existing Local Repository**
+* in the menu, select **Add Existing Local Repository**
 * navigate the filesystem and select the `<project>.git` folder
 * click the **Open** button
 
