@@ -61,7 +61,7 @@ With SourceTree:
 
 ## Edit the .gitignore file
 
-With the editor of your choice (even with my known reluctance for Microsoft programs, my favourite is now [Visual Studio Code](https://code.visualstudio.com)):
+With the editor of your choice:
 
 * add the following to `.gitignore`:
  
