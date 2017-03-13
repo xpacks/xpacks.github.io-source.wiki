@@ -210,6 +210,12 @@ If the license is not a standard one, provide the text in a `LICENSE` file and u
 { "license" : "SEE LICENSE IN <filename>" }
 ```
 
+## Publish the initial version to the npm registry
+
+```
+npm publish --access public
+```
+
 
 
 ---
