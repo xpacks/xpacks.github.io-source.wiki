@@ -1,4 +1,4 @@
-# How to create original packs manually?
+# How to manually create xPacks with original content?
 
 These are the recommended steps to create packages with original content.
 
