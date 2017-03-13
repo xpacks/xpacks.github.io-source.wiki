@@ -149,10 +149,11 @@ With the GitHub web interface:
  
 ## Create the npm package
 
-Until the `xpm` tool will be available, use `npm` and later edit the `package.json`.
+Until the `xpm` tool will be available, use `npm` and later edit the `package.json`. 
 
 ```
-npm init
+$ cd <project>.git
+$ npm init
 ```
 
 * as **name:** enter the scope (your npm account name or one of your npm organisations) and the project name, without `.git` (like `@ilg/drtm`)
@@ -213,7 +214,8 @@ If the license is not a standard one, provide the text in a `LICENSE` file and u
 ## Publish the initial version to the npm registry
 
 ```
-npm publish --access public
+$ cd <project>.git
+$ npm publish --access public
 ```
 
 
