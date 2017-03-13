@@ -17,8 +17,8 @@ It is recommended to install the **Current** version of Node.js; separate instal
 
 In the xPack context, SourceTree can be helpful to:
 
-* to manage submodules
-* to do selective merges 
+* manage submodules
+* do selective merges 
 * ocasionaly for features like _Amend last commit_
 
 On first run:
