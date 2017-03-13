@@ -8,7 +8,7 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Create the package
 
-* with a browser, at GitHub, ([µOS++](https://github.com/micro-os-plus) or [xPacks](https://github.com/xpacks))
+* with a browser, at GitHub, select your account or one of your organisations (like [µOS++](https://github.com/micro-os-plus) or [xPacks](https://github.com/xpacks))
   * click the green **New** button to create a new repository
   * enter **Description** (like "An xPack with ...")
   * select **Public**
@@ -16,7 +16,7 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
   * select **Add .gitignore: C++** 
   * select **Add a license: MIT License**; this is the license of choice for xPacks, but any other license of your choice is also ok
   * click the **Create Repository** button
-* select the GitHub Setting
+* select the **Settings** tab
   * in the **Features** section, disable the **Wikis** option
 
 ## Clone the repository to a local folder
@@ -25,17 +25,20 @@ On macOS and Windows, the easiest way is with GitHub Desktop.
 
 In the GitHub web interface:
 
-* select the project
+* select the GitHub project
+* select the **Code** tab
 * click the **Clone or download** button; this will open a small **Clone to HTTPS** window
 * click the **Open in Desktop** button
 * in GitHub Desktop
   * create a folder where to store all xPacks (preferably named `xpacks`)
   * select it
   * add `.git` to the name proposed in the **Clone As:** field, to read something like `<project>.git`
-  * click the Clone button
+  * click the **Clone** button
 
 On GNU/Linux:
 
+* select the GitHub project
+* select the **Code** tab
 * click the **Clone or download** button; this will open a small **Clone to HTTPS** window
 * click the **Copy** icon, or explicitly copy the URL 
 * in a terminal window, in a place of our choice, create a folder to store all xPacks (preferably named `xpacks`):
@@ -48,7 +51,8 @@ $ git clone https://github.com/<user>/<project>.git <project>.git
 
 ## Add to SourceTree 
 
-With SourceTree
+With SourceTree:
+
 * select the xPacks group
 * click the **+ New Repository** button
 * in the menu, select **Add Existing Local Repository**
@@ -99,7 +103,7 @@ Check and possibly adjust to match your LICENSE requirements.
 With GitHub Desktop:
 
 * select the `LICENSE` file
-* in the **Summary** field, enter **LICENSE: update user name**
+* in the **Summary** field, enter **LICENSE: update copyright owner**
 * click the **Commit to master** button
 
 ## Edit the master README.md file
@@ -116,7 +120,7 @@ switch to the `xpack` branch to get the project files.
 With GitHub Desktop:
 
 * select the `README.md` file
-* in the **Summary** field, enter **README: 'no master' notice**
+* in the **Summary** field, enter **README.md: 'no master' notice**
 * click the **Commit to master** button
 * click the **Sync** button (to push the `master` branch to the server)
 
@@ -132,7 +136,7 @@ With GitHub Desktop:
 
 With the GitHub web interface:
 
-(if necessary, in GitHub Desktop, select the project and right click **View on GitHub**)
+(as shortcut to reach it, in GitHub Desktop, select the project and right click **View on GitHub**)
 
 * select the **Settings** tab
 * select the **Branches** grouping
@@ -140,6 +144,56 @@ With the GitHub web interface:
 * click the **Update** button
 * click the **I understand, update the default branch** confirmation window
  
+## Create the npm package
+
+Until the `xpm` tool will be available, use `npm` and later edit the `package.json`.
+
+```
+npm init
+```
+
+* as **name:** enter the scope (your npm account name or one of your npm organisations) and the project name, without `.git` (like `@ilg/drtm`)
+* as **version:**, enter 0.0.1 if the project is in development, or accept 1.0.0 for the first stable release
+* as **description:**, use the same string as the GitHub project description
+* as **entry point:**, accept the default, it has no significance for xPacks
+* as **test command:**, or now accept the empty default
+* as **git repository:**, check/update/accept the project Git URL
+* as **keywords:**, enter `xpack` and any other keywords that describe your project (like c++ micro-os-plus etc), separated by spaces
+* as **author:**, enter your name as you want it displayed (like Last First) 
+* as **license:**, enter the [SPDX](https://spdx.org/licenses/) license identifier (like MIT)
+* review the entered data, and accept the content (some of the details must be manually edited anyway)
+
+With the editor of choice, open `package.json`.
+
+* remove the `"main": "index.js",` definition, it is specific to JavaScript packages
+* replace the short version of the **author** string with an object, like:
+```
+  "author": {
+    "name": "Liviu Ionescu",
+    "email": "ilg@livius.net",
+    "url": "http://liviusdotnet.wordpress.com"
+  },
+```
+* if the package is inspired by other existing code, enter the author as the first contributor, for example:
+```
+  "contributors": [
+    {
+      "name": "SEGGER Microcontroller GmbH & Co. KG",
+      "email": "support@segger.com",
+      "url": "https://www.segger.com/"
+    }
+  ],
+```
+* optionally, add placeholders for configuration definitions and dependencies:
+```
+  "config": {},
+  "dependencies": {},
+```
+* before the last definition, add an empty `xpack` object:
+```
+  "xpack": {}, 
+``` 
+
 
 ---
 & add custom content
