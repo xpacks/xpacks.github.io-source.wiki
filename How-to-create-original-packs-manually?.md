@@ -231,7 +231,7 @@ With GitHub Desktop:
 
 With SourceTree:
 
-* select the main menu, **Repository** **Tag...**
+* select the main menu, **Repository** → **Tag...**
 * select the **Add Tag** tab
 * as **Tag Name:** enter v0.0.1 (or the actual version used)
 * click the **Push** button
