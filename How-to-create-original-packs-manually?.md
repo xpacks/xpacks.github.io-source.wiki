@@ -52,7 +52,7 @@ $ git clone https://github.com/<user>/<project>.git <project>.git
 
 ## Add to SourceTree 
 
-With SourceTree:
+[Optional] With SourceTree:
 
 * select the xPacks group
 * click the **+ New Repository** button
