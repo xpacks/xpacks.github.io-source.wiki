@@ -287,6 +287,10 @@ $ npm version minor
 $ npm version major
 ```
 
+With GitHub Desktop:
+
+* click **Sync**, to push the commits
+
 ## Add tests
 
 * with Eclipse, add folder `tests`
@@ -307,4 +311,3 @@ With GitHub Desktop:
 ## Publish the branch
 
 * with GitHub Desktop, select `xpack` and click **Sync**, to push the commits
-
