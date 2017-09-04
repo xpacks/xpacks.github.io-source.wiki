@@ -269,21 +269,6 @@ With GitHub Desktop:
 * in the **Summary** field, enter **add initial content**
 * click the **Commit to xpack** button
 
-## Bump version
-
-In general, depending on the 'disruption' degree, chose one of the following:
-
-```
-$ cd <project>.git
-$ npm version patch
-$ npm version minor
-$ npm version major
-```
-
-With GitHub Desktop:
-
-* click **Sync**, to push the commits
-
 ## Add tests
 
 * with Eclipse, add folder `tests`
@@ -311,3 +296,18 @@ With GitHub Desktop:
 $ cd <project>.git
 $ npm publish --access public
 ```
+
+## Bump version
+
+In general, depending on the 'disruption' degree, chose one of the following:
+
+```
+$ cd <project>.git
+$ npm version patch
+$ npm version minor
+$ npm version major
+```
+
+With GitHub Desktop:
+
+* click **Sync**, to push the commits
