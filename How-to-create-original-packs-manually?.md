@@ -62,7 +62,7 @@ $ git clone https://github.com/<user>/<project>.git <project>.git
 
 ## Edit the .gitignore file
 
-With the editor of your choice:
+With Visual Studio Code or the editor of your choice:
 
 * add the following to `.gitignore`:
  
