@@ -217,7 +217,7 @@ With the editor of choice, open `package.json`.
 ``` 
 * remove the `#readme` from the end of the `"homepage"` URL definition
 
-If the license is not a standard one, provide the text in a `LICENSE` file and update the JSON to read:
+* if the license is not a standard one, provide the text in a `LICENSE` file and update the JSON to read:
 
 ```
 { "license" : "SEE LICENSE IN <filename>" }
