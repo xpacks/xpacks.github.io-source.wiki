@@ -175,7 +175,7 @@ $ npm init
 * as **test command:**, or now accept the empty default
 * as **git repository:**, check/update/accept the project Git URL
 * as **keywords:**, enter `xpack` and any other keywords that describe your project (like c++ micro-os-plus etc), separated by spaces
-* as **author:**, enter your name as you want it displayed (like Last First); you can edit it later to add email and url; 
+* as **author:**, accept the empty default, you'll edit it later to enter full data
 * as **license:**, enter the [SPDX](https://spdx.org/licenses/) license identifier (like MIT)
 * review the entered data, and accept the content (some of the details must be manually edited anyway)
 
