@@ -301,7 +301,7 @@ With GitHub Desktop:
 
 * click the **Uncommitted Change** button
 * select the new files
-* in the **Summary** field, enter **add tests
+* in the **Summary** field, enter **add tests**
 * click the **Commit to xpack** button
 
 ## Publish the branch
