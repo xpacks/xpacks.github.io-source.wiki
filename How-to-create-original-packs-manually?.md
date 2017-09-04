@@ -129,7 +129,6 @@ With GitHub Desktop:
 * select the `README.md` file
 * in the **Summary** field, enter **README.md: 'no master' notice**
 * click the **Commit to master** button
-* click the **Sync** button (to push the `master` branch to the server)
 
 ## Publish the master branch
 
