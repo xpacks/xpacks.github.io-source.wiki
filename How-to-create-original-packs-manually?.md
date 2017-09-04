@@ -94,7 +94,7 @@ build/
 
 With GitHub Desktop:
 
-* click the **1 Uncommitted Change** button (to the left of **History**)
+* click the **Uncommitted Change** button (to the left of **History**)
 * select the `.gitignore` file
 * in the **Summary** field, enter **.gitignore: add npm & Eclipse specifics**
 * click the **Commit to master** button
@@ -107,7 +107,7 @@ Check and possibly adjust to match your LICENSE requirements.
 
 With GitHub Desktop:
 
-* click the **1 Uncommitted Change** button
+* click the **Uncommitted Change** button
 * select the `LICENSE` file
 * in the **Summary** field, enter **LICENSE: update copyright owner**
 * click the **Commit to master** button
@@ -125,7 +125,7 @@ switch to the `xpack` branch to get the project files.
 
 With GitHub Desktop:
 
-* click the **1 Uncommitted Change** button
+* click the **Uncommitted Change** button
 * select the `README.md` file
 * in the **Summary** field, enter **README.md: 'no master' notice**
 * click the **Commit to master** button
@@ -163,7 +163,7 @@ $ npm init
 ```
 
 * as **name:** enter the scope (your npm account name or one of your npm organisations) and the project name, without `.git` (like `@micro-os-plus/diag-trace`)
-* as **version:**, enter 0.0.1 if the project is in development, or accept 1.0.0 for the first stable release; generally use the [semver](http://semver.org) conventions
+* as **version:**, enter 0.0.1 if the project is in early development, or accept 1.0.0 for the first stable release; generally use the [semver](http://semver.org) conventions
 * as **description:**, use the same string as the GitHub project description
 * as **entry point:**, accept the default, it has no significance for xPacks
 * as **test command:**, or now accept the empty default
@@ -224,39 +224,43 @@ With the editor of your choice:
 * **do not start with H1**, since it is not shown by the npm server; H2 is ok
 * after the main title, copy the project description
 * explain how to install the xPack; for `npm` it is more or less redundant, but when `xpm` will be available, it is important to mention it (like `npm install @ilg/segger-jlink-rtos-plugin-sdk`)
-* in the License section, use 'The original content is released under the MIT License, with all rights reserved to Liviu Ionescu.'
+* in the License section, use something like 'The original content is released under the MIT License, with all rights reserved to Liviu Ionescu.'
 
 With GitHub Desktop:
 
+* click the **Uncommitted Change** button
 * select the `README.md` file
 * in the **Summary** field, enter **README.md: preliminary content**
 * click the **Commit to xpack** button
+
+## Commit the initial package file
+
+With GitHub Desktop:
+
+* click the **Uncommitted Change** button
+* select the `package.json`
+* in the **Summary** field, enter **package.json: v1.0.0**
+* click the **Commit to xpack** button
+
+## Publish the initial version to GitHub
+
+With GitHub Desktop:
+
 * click the **Sync** button (to push the `xpack` branch to the server)
-
-## Add initial release tag
-
-With SourceTree:
-
-* select the main menu, **Repository** → **Tag...**
-* select the **Add Tag** tab
-* as **Tag Name:** enter v0.0.1 (or the actual version used)
-* click the **Push** button
 
 ## Publish the initial version to the npm registry
 
-```
+```bash
 $ cd <project>.git
 $ npm publish --access public
 ```
 
 ## Add more content
 
-TODO
+With Visual Studio Code:
 
-With Eclipse:
-
-* create project
 * create `include` and `src` folders 
+* add files
 
 ## Bump version
 
@@ -268,53 +272,6 @@ $ npm version patch
 $ npm version minor
 $ npm version major
 ```
-
-
-
----
-& add custom content
-* with Eclipse, **File** → **New** → **Project** 
-  * Project name: XXX-xpack
-  * Disable Use default location
-  * select `XXX-xpack` folder
-  * Next
-  * Finish
-* with GitHub Desktop, commit to `xpack` using **make Eclipse project** as message
-* with Eclipse, delete the newly created project (without deleting files), further edits will go via the `micro-os-plus-iii-tree` project
-* add `xpack.json` (copy from another project and edit)
-* add COPYING, COPYING.LESSER, or LICENSE (LICENSE.pdf), if needed
-* add `.xpack_ignore` (copy from another project and edit)
-
-```
-.DS_Store
-.cproject
-.project
-.settings/
-.yotta.json
-Debug/
-Release/
-test-*/
-NOTICE.md
-Thumbs.db
-build/
-upload.tar.gz
-yotta_modules/
-yotta_targets/
-```
-
-* add `.xcdl.json` (copy from another project and edit)
-* update main `NOTES.md` with changes & other details
-* run the xcdl scripts to prepare yotta
-
-```
-/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-module
-/Users/ilg/My\ Files/MacBookPro\ Projects/XCDL/xcdl-js.git/bin/xcdl-js update-readme
-```
-* with GitHub Desktop, commit to `xpack`, using **add xpack.json and .xcdl.json** as message
-
-## Add content
-
-* with Eclipse, add the `include/XXX` and `src` folders, and populate with files
 
 ## Add tests
 
@@ -329,17 +286,3 @@ yotta_targets/
 * with GitHub Desktop, commit to `xpack` using **add content and tests** as message
 * with GitHub Desktop, select `xpack` and click **Publish**, to push the commits
 
-## Change default branch to `xpack`
-
-* with a browser, at GitHub project → Settings, configure `xpack` as **Default branch**.
-
-## Add tags
-
-Using the [Semantic Versioning](http://semver.org) syntax, preferably with the original CMSIC pack release version names, prefixed with `v`, as suggested by GitHub:
-
-```
-v2.6.0
-v1.2.3-1
-```
-
-Enter tags in chronological order, oldest first, otherwise GitHub will show them in bad order.
