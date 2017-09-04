@@ -268,12 +268,12 @@ With GitHub Desktop:
 
 * click the **Uncommitted Change** button
 * select the new files
-* in the **Summary** field, enter **initial content**
+* in the **Summary** field, enter **add initial content**
 * click the **Commit to xpack** button
 
 ## Bump version
 
-Depending on the 'disruption' degree, chose one of the following:
+In general, depending on the 'disruption' degree, chose one of the following:
 
 ```
 $ cd <project>.git
@@ -290,8 +290,16 @@ $ npm version major
 * run tests (see README.md for details)
 * adjust sources, if needed
 
+## Commit the initial tests
+
+With GitHub Desktop:
+
+* click the **Uncommitted Change** button
+* select the new files
+* in the **Summary** field, enter **add tests
+* click the **Commit to xpack** button
+
 ## Publish the branch
 
-* with GitHub Desktop, commit to `xpack` using **add content and tests** as message
-* with GitHub Desktop, select `xpack` and click **Publish**, to push the commits
+* with GitHub Desktop, select `xpack` and click **Sync**, to push the commits
 
