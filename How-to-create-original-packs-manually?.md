@@ -228,7 +228,7 @@ With GitHub Desktop:
 
 * click the **Uncommitted Change** button
 * select the `package.json`
-* in the **Summary** field, enter **package.json: v1.0.0**
+* in the **Summary** field, enter **package.json: v1.0.0** or **package.json: v0.0.1**
 * click the **Commit to xpack** button
 
 ## Edit the README.md file with actual content
