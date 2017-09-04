@@ -131,13 +131,19 @@ With GitHub Desktop:
 * click the **Commit to master** button
 * click the **Sync** button (to push the `master` branch to the server)
 
+## Publish the master branch
+
+With GitHub Desktop:
+
+* click the **Sync** button (to push the `master` branch to the server)
+
 ## Create the `xpack` branch 
 
 With GitHub Desktop:
 
 * select the `master` branch
 * click the **Add a branch** button 
-* in the **Name** field, enter **xpack**
+* in the **Name** field, enter `xpack`
 * click the **Create Branch** button
 * click the **Publish** button
 
