@@ -262,6 +262,15 @@ With Visual Studio Code:
 * create `include` and `src` folders 
 * add files
 
+## Commit the initial content
+
+With GitHub Desktop:
+
+* click the **Uncommitted Change** button
+* select the new files
+* in the **Summary** field, enter **initial content**
+* click the **Commit to xpack** button
+
 ## Bump version
 
 Depending on the 'disruption' degree, chose one of the following:
