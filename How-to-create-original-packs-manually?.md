@@ -253,13 +253,6 @@ With GitHub Desktop:
 
 * click the **Sync** button (to push the `xpack` branch to the server)
 
-## Publish the initial version to the npm registry
-
-```bash
-$ cd <project>.git
-$ npm publish --access public
-```
-
 ## Add more content
 
 With Visual Studio Code:
@@ -311,3 +304,10 @@ With GitHub Desktop:
 ## Publish the branch
 
 * with GitHub Desktop, select `xpack` and click **Sync**, to push the commits
+
+## Publish the initial version to the npm registry
+
+```bash
+$ cd <project>.git
+$ npm publish --access public
+```
