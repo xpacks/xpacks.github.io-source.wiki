@@ -222,6 +222,15 @@ With the editor of choice, open `package.json`.
 { "license" : "SEE LICENSE IN <filename>" }
 ```
 
+## Commit the initial package file
+
+With GitHub Desktop:
+
+* click the **Uncommitted Change** button
+* select the `package.json`
+* in the **Summary** field, enter **package.json: v1.0.0**
+* click the **Commit to xpack** button
+
 ## Edit the README.md file with actual content
 
 With the editor of your choice:
@@ -236,15 +245,6 @@ With GitHub Desktop:
 * click the **Uncommitted Change** button
 * select the `README.md` file
 * in the **Summary** field, enter **README.md: preliminary content**
-* click the **Commit to xpack** button
-
-## Commit the initial package file
-
-With GitHub Desktop:
-
-* click the **Uncommitted Change** button
-* select the `package.json`
-* in the **Summary** field, enter **package.json: v1.0.0**
 * click the **Commit to xpack** button
 
 ## Publish the initial version to GitHub
