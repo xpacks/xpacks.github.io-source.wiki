@@ -155,13 +155,15 @@ With the GitHub web interface:
 
 Until the `xpm` tool will be available, use `npm` and later edit the `package.json`. 
 
-```
+* open a terminal in the project folder; as a shortcut, in GitHub Desktop, select the project and right click **Open in Terminal**) 
+
+```bash
 $ cd <project>.git
 $ npm init
 ```
 
-* as **name:** enter the scope (your npm account name or one of your npm organisations) and the project name, without `.git` (like `@ilg/drtm`)
-* as **version:**, enter 0.0.1 if the project is in development, or accept 1.0.0 for the first stable release
+* as **name:** enter the scope (your npm account name or one of your npm organisations) and the project name, without `.git` (like `@micro-os-plus/diag-trace`)
+* as **version:**, enter 0.0.1 if the project is in development, or accept 1.0.0 for the first stable release; generally use the [semver](http://semver.org) conventions
 * as **description:**, use the same string as the GitHub project description
 * as **entry point:**, accept the default, it has no significance for xPacks
 * as **test command:**, or now accept the empty default
@@ -175,7 +177,7 @@ With the editor of choice, open `package.json`.
 
 * remove the `"main": "index.js",` definition, it is specific to JavaScript packages
 * replace the short version of the **author** string with an object, like:
-```
+```json
   "author": {
     "name": "Liviu Ionescu",
     "email": "ilg@livius.net",
@@ -183,7 +185,7 @@ With the editor of choice, open `package.json`.
   },
 ```
 * if the package is inspired by other existing code, enter the author as the first contributor, for example:
-```
+```json
   "contributors": [
     {
       "name": "SEGGER Microcontroller GmbH & Co. KG",
