@@ -94,7 +94,7 @@ build/
 
 With GitHub Desktop:
 
-* click the **1 Uncommitted Change** button (left of **History**)
+* click the **1 Uncommitted Change** button (to the left of **History**)
 * select the `.gitignore` file
 * in the **Summary** field, enter **.gitignore: add npm & Eclipse specifics**
 * click the **Commit to master** button
@@ -107,6 +107,7 @@ Check and possibly adjust to match your LICENSE requirements.
 
 With GitHub Desktop:
 
+* click the **1 Uncommitted Change** button
 * select the `LICENSE` file
 * in the **Summary** field, enter **LICENSE: update copyright owner**
 * click the **Commit to master** button
@@ -124,6 +125,7 @@ switch to the `xpack` branch to get the project files.
 
 With GitHub Desktop:
 
+* click the **1 Uncommitted Change** button
 * select the `README.md` file
 * in the **Summary** field, enter **README.md: 'no master' notice**
 * click the **Commit to master** button
