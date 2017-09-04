@@ -44,7 +44,7 @@ On GNU/Linux:
 * click the **Copy** icon, or explicitly copy the URL 
 * in a terminal window, in a place of our choice, create a folder to store all xPacks (preferably named `xpacks`):
 
-```
+```bash
 $ mkdir -p xpacks
 $ cd xpacks
 $ git clone https://github.com/<user>/<project>.git <project>.git
@@ -94,6 +94,7 @@ build/
 
 With GitHub Desktop:
 
+* click the **1 Uncommitted Change** button (left of **History**)
 * select the `.gitignore` file
 * in the **Summary** field, enter **.gitignore: add npm & Eclipse specifics**
 * click the **Commit to master** button
