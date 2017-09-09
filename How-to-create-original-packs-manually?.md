@@ -94,7 +94,7 @@ build/
 
 With GitHub Desktop:
 
-* click the **Uncommitted Change** button (to the left of **History**)
+* click the **1 Uncommitted Change** button (to the left of **History**)
 * select the `.gitignore` file
 * in the **Summary** field, enter **.gitignore: add npm & Eclipse specifics**
 * click the **Commit to master** button
