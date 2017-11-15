@@ -44,7 +44,7 @@ On GNU/Linux:
 * click the **Copy** icon, or explicitly copy the URL 
 * in a terminal window, in a place of our choice, create a folder to store all xPacks (preferably named `xpacks`):
 
-```bash
+```console
 $ mkdir -p xpacks
 $ cd xpacks
 $ git clone https://github.com/<user>/<project>.git <project>.git
@@ -162,7 +162,7 @@ Until the `xpm` tool will be available, use `npm` and later edit the `package.js
 
 * open a terminal in the project folder; as a shortcut, in GitHub Desktop, select the project and right click **Open in Terminal**) 
 
-```bash
+```console
 $ cd <project>.git
 $ npm init
 ```
@@ -292,7 +292,7 @@ With GitHub Desktop:
 
 ## Publish the initial version to the npm registry
 
-```bash
+```console
 $ cd <project>.git
 $ npm publish --access public
 ```
@@ -301,7 +301,7 @@ $ npm publish --access public
 
 In general, depending on the 'disruption' degree, chose one of the following:
 
-```
+```console
 $ cd <project>.git
 $ npm version patch
 $ npm version minor
