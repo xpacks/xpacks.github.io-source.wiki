@@ -202,8 +202,15 @@ With the editor of choice, open `package.json`.
 * remove the `#readme` from the end of the `"homepage"` URL definition
 * optionally, add placeholders for configuration definitions and dependencies:
 ```
-  "config": {},
-  "dependencies": {},
+  "devDependencies": {
+    "standard": "~10.0.3"
+  },
+  "peerDependencies": {},
+  "bundledDependencies": [],
+  "optionalDependencies": {},
+  "engines": {
+    "node": ">7.7.0"
+  },
 ```
 * if the dependencies are known, enter them as an object; be sure you do not use `latest`; prefer `~` for _about the same_:
 ```
