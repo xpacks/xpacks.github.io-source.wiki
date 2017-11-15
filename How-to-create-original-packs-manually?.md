@@ -199,6 +199,7 @@ With the editor of choice, open `package.json`.
     }
   ],
 ```
+* remove the `#readme` from the end of the `"homepage"` URL definition
 * optionally, add placeholders for configuration definitions and dependencies:
 ```
   "config": {},
@@ -214,7 +215,6 @@ With the editor of choice, open `package.json`.
 ```
   "xpack": {}, 
 ``` 
-* remove the `#readme` from the end of the `"homepage"` URL definition
 
 * if the license is not a standard one, provide the text in a `LICENSE` file and update the JSON to read:
 
