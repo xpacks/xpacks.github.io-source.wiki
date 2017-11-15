@@ -204,10 +204,10 @@ With the editor of choice, open `package.json`.
   "config": {},
   "dependencies": {},
 ```
-* if the dependencies are known, enter them as an object; be sure you do not use `latest`; prefer `^` for compatible:
+* if the dependencies are known, enter them as an object; be sure you do not use `latest`; prefer `~` for _about the same_:
 ```
   "dependencies": {
-    "@ilg/drtm": "^1.2.3"
+    "@ilg/drtm": "~1.2.3"
   },
 ```
 * before the last definition, add an empty `xpack` object:
