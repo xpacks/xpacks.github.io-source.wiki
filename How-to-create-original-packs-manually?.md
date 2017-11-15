@@ -127,7 +127,7 @@ With GitHub Desktop:
 
 * click the **Uncommitted Change** button
 * select the `README.md` file
-* in the **Summary** field, enter **README.md: 'no master' notice**
+* in the **Summary** field, enter **README: 'no master' notice**
 * click the **Commit to master** button
 
 ## Publish the master branch
@@ -244,7 +244,7 @@ With GitHub Desktop:
 
 * click the **Uncommitted Change** button
 * select the `README.md` file
-* in the **Summary** field, enter **README.md: preliminary content**
+* in the **Summary** field, enter **README: preliminary content**
 * click the **Commit to xpack** button
 
 ## Publish the initial version to GitHub
