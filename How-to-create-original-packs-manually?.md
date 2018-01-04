@@ -18,7 +18,7 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
   * select **Add a license: MIT License**; this is the license of choice for xPacks, but any other license of your choice is also ok
   * click the **Create Repository** button
 * select the **Settings** tab
-  * in the **Features** section, disable the **Wikis** option
+  * in the **Features** section, disable the **Wikis** and **Projects** options
 
 ## Clone the repository to a local folder
 
