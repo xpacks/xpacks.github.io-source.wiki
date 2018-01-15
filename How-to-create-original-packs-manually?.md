@@ -22,22 +22,6 @@ See [Prerequisites](/xpacks/xpacks.github.io-source/wiki/Prerequisites).
 
 ## Clone the repository to a local folder
 
-On macOS and Windows, the easiest way is with GitHub Desktop.
-
-In the GitHub web interface:
-
-* select the GitHub project
-* select the **Code** tab
-* click the **Clone or download** button; this will open a small **Clone to HTTPS** window
-* click the **Open in Desktop** button
-* in GitHub Desktop
-  * create a folder where to store all xPacks (preferably named `xpacks`)
-  * select it
-  * add `.git` to the name proposed in the **Clone As:** field, to read something like `<project>.git`
-  * click the **Clone** button
-
-On GNU/Linux:
-
 * select the GitHub project
 * select the **Code** tab
 * click the **Clone or download** button; this will open a small **Clone to HTTPS** window
@@ -49,16 +33,6 @@ $ mkdir -p xpacks
 $ cd xpacks
 $ git clone https://github.com/<user>/<project>.git <project>.git
 ```
-
-## Add to SourceTree 
-
-[Optional] With SourceTree:
-
-* select the xPacks group
-* click the **+ New Repository** button
-* in the menu, select **Add Existing Local Repository**
-* navigate the filesystem and select the `<project>.git` folder
-* click the **Open** button
 
 ## Edit the .gitignore file
 
@@ -92,12 +66,11 @@ build/
 # end
 ```
 
-With GitHub Desktop:
+With Sourcetree or git:
 
-* click the **1 Uncommitted Change** button (to the left of **History**)
-* select the `.gitignore` file
-* in the **Summary** field, enter **.gitignore: add npm & Eclipse specifics**
-* click the **Commit to master** button
+* stage the `.gitignore` file
+* commit with the following message: **.gitignore: add npm & Eclipse specifics**
+* click the **Commit** button
 
 ## Check/edit the LICENSE file
 
@@ -105,12 +78,20 @@ The automatically generated `LICENSE` file already includes the user name as the
 
 Check and possibly adjust to match your LICENSE requirements.
 
-With GitHub Desktop:
+```
+MIT License
 
-* click the **Uncommitted Change** button
-* select the `LICENSE` file
-* in the **Summary** field, enter **LICENSE: update copyright owner**
-* click the **Commit to master** button
+Copyright (c) 2018  Liviu Ionescu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+...
+```
+
+With Sourcetree or git:
+
+* stage the `LICENSE` file
+* commit with the following message:  **LICENSE: update copyright owner**
+* click the **Commit** button
 
 ## Edit the master README.md file
 
@@ -123,32 +104,32 @@ This project does not use the `master` branch, please
 switch to the `xpack` branch to get the project files.
 ```
 
-With GitHub Desktop:
+With Sourcetree or git:
 
-* click the **Uncommitted Change** button
-* select the `README.md` file
-* in the **Summary** field, enter **README: 'no master' notice**
-* click the **Commit to master** button
-
-## Publish the master branch
-
-With GitHub Desktop:
-
-* click the **Sync** button (to push the `master` branch to the server)
+* stage the `README.md` file
+* commit with the following message: **README: 'no master' notice**
+* click the **Commit** button
 
 ## Create the `xpack` branch 
 
-With GitHub Desktop:
+With Sourcetree or git:
 
 * select the `master` branch
-* click the **Add a branch** button 
-* in the **Name** field, enter `xpack`
+* click the **Branch** button 
+* in the **Name Branch** field, enter `xpack`
 * click the **Create Branch** button
-* click the **Publish** button
+
+## Publish both branches
+
+With Sourcetree or git:
+
+* click the **Push** button
+* select the `master` and `xpack` local branches
+* click the **OK** button
 
 With the GitHub web interface:
 
-(as shortcut to reach it, in GitHub Desktop, select the project and right click **View on GitHub**)
+(as shortcut, in Sourcetree, click the **View Remote** button)
 
 * select the **Settings** tab
 * select the **Branches** grouping
@@ -160,14 +141,14 @@ With the GitHub web interface:
 
 Until the `xpm` tool will be available, use `npm` and later edit the `package.json`. 
 
-* open a terminal in the project folder; as a shortcut, in GitHub Desktop, select the project and right click **Open in Terminal**) 
+* open a terminal in the project folder; as a shortcut, in Sourcetree, click the **Terminal** button) 
 
 ```console
 $ cd <project>.git
 $ npm init
 ```
 
-* as **name:** enter the scope (your npm account name or one of your npm organisations) and the project name, without `.git` (like `@micro-os-plus/diag-trace`)
+* as **name:** enter the scope (your npm account name or one of your npm organisations) and the project name, without `-xpack.git` (like `@micro-os-plus/diag-trace`)
 * as **version:**, enter 0.0.1 if the project is in early development, or accept 1.0.0 for the first stable release; generally use the [semver](http://semver.org) conventions
 * as **description:**, use the same string as the GitHub project description
 * as **entry point:**, accept the default, it has no significance for xPacks
@@ -218,9 +199,9 @@ With the editor of choice, open `package.json`.
     "@ilg/drtm": "~1.2.3"
   },
 ```
-* before the last definition, add an empty `xpack` object:
+* at the end, add an empty `xpack` object:
 ```
-  "xpack": {}, 
+  "xpack": {}
 ``` 
 
 * if the license is not a standard one, provide the text in a `LICENSE` file and update the JSON to read:
@@ -231,12 +212,11 @@ With the editor of choice, open `package.json`.
 
 ## Commit the initial package file
 
-With GitHub Desktop:
+With Sourcetree or git:
 
-* click the **Uncommitted Change** button
-* select the `package.json`
-* in the **Summary** field, enter **package.json: v1.0.0** or **package.json: v0.0.1**
-* click the **Commit to xpack** button
+* stage the `package.json`
+* commit with the following message: **package.json: v1.0.0** or **package.json: v0.0.1**
+* click the **Commit** button
 
 ## Edit the README.md file with actual content
 
@@ -245,20 +225,23 @@ With the editor of your choice:
 * **do not start with H1**, since it is not shown by the npm server; H2 is ok
 * after the main title, copy the project description
 * explain how to install the xPack; for `npm` it is more or less redundant, but when `xpm` will be available, it is important to mention it (like `npm install @ilg/segger-jlink-rtos-plugin-sdk`)
-* in the License section, use something like 'The original content is released under the MIT License, with all rights reserved to Liviu Ionescu.'
+* in the License section, use something like 
 
-With GitHub Desktop:
+```
+The original content is released under the [MIT License](https://opensource.org/licenses/MIT), with all rights reserved to [Liviu Ionescu](https://github.com/ilg-ul).
+```
 
-* click the **Uncommitted Change** button
-* select the `README.md` file
-* in the **Summary** field, enter **README: preliminary content**
-* click the **Commit to xpack** button
+With Sourcetree or git:
+
+* stage the `README.md` file
+* commit with the following message: **README: preliminary content**
+* click the **Commit** button
 
 ## Publish the initial version to GitHub
 
-With GitHub Desktop:
+With Sourcetree or git:
 
-* click the **Sync** button (to push the `xpack` branch to the server)
+* click the **Push** button (to push the `xpack` branch to the server)
 
 ## Add more content
 
@@ -269,12 +252,11 @@ With Visual Studio Code:
 
 ## Commit the initial content
 
-With GitHub Desktop:
+With Sourcetree or git:
 
-* click the **Uncommitted Change** button
-* select the new files
-* in the **Summary** field, enter **add initial content**
-* click the **Commit to xpack** button
+* stage the new files
+* commit with the following message: **add initial content**
+* click the **Commit** button
 
 ## Add tests
 
@@ -286,16 +268,15 @@ With GitHub Desktop:
 
 ## Commit the initial tests
 
-With GitHub Desktop:
+With Sourcetree or git:
 
-* click the **Uncommitted Change** button
-* select the new files
-* in the **Summary** field, enter **add tests**
-* click the **Commit to xpack** button
+* stage the new files
+* commit with the following message: **add tests**
+* click the **Commit** button
 
 ## Publish the branch
 
-* with GitHub Desktop, select `xpack` and click **Sync**, to push the commits
+* with Sourcetree or git, click **Push** and select `xpack`
 
 ## Publish the initial version to the npm registry
 
@@ -315,6 +296,6 @@ $ npm version minor
 $ npm version major
 ```
 
-With GitHub Desktop:
+With Sourcetree or git:
 
-* click **Sync**, to push the commits
+* click **Push**, to push the commits
